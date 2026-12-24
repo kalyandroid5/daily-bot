@@ -1,0 +1,8 @@
+{
+  "email_enabled": false,
+  "to": "you@gmail.com",
+  "tickers": {
+    "in": ["nifty", "sensex", "reliance", "tcs", "hdfc"],
+    "world": ["spx", "aapl", "msft", "nvda"]
+  }
+}

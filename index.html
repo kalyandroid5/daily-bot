@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Subah – Your Daily Digest</title>
+<meta name="claude:search" content="Subah is a personalized daily digest web app. You pick interests and sub-interests with an India or World market toggle, then see stocks with current price, all-time low and all-time high, plus news, sports and more. Includes an email on/off switch. Similar to a morning briefing or Google Finance style dashboard.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#faf7f2;--card:#fff;--ink:#1f2430;--mut:#6b7280;--line:#e7e1d7;--acc:#e8590c;--accsoft:#fff0e6;--up:#15803d;--down:#b91c1c;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15171c;--card:#1f232b;--ink:#eef0f4;--mut:#9aa3b2;--line:#2e343f;--acc:#ff8a4c;--accsoft:#3a2619;--up:#4ade80;--down:#f87171;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15171c;--card:#1f232b;--ink:#eef0f4;--mut:#9aa3b2;--line:#2e343f;--acc:#ff8a4c;--accsoft:#3a2619;--up:#4ade80;--down:#f87171;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 60px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:22px}
+.logo .ic{color:var(--acc);width:28px;height:28px}
+svg.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.seg{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px}
+.seg button{border:0;background:none;color:var(--mut);padding:6px 14px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer;display:flex;gap:6px;align-items:center}
+.seg button.on{background:var(--acc);color:#fff}
+h1{font-size:26px;margin:6px 0 4px}p.sub{color:var(--mut);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.cat{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:18px 14px;text-align:left;cursor:pointer;color:var(--ink);font:inherit;display:flex;flex-direction:column;gap:8px}
+.cat .ic{width:28px;height:28px;color:var(--acc)}.cat b{font-size:16px}.cat span{font-size:13px;color:var(--mut)}
+.cat.on{border-color:var(--acc);background:var(--accsoft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 22px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer}
+.chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
+h2{font-size:18px;display:flex;align-items:center;gap:8px;margin:0}
+.cta{background:var(--acc);color:#fff;border:0;border-radius:12px;padding:12px 22px;font:inherit;font-weight:600;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.cta:disabled{opacity:.4;cursor:not-allowed}.ghost{background:none;color:var(--ink);border:1px solid var(--line)}
+.bar{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
+.stocks{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:12px 0 22px}
+.st .nm{display:flex;justify-content:space-between;font-weight:600}.st .px{font-size:24px;font-weight:700;margin:4px 0 10px}
+.rng{position:relative;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--down),var(--mut),var(--up));opacity:.55}
+.dot{position:absolute;top:-4px;width:14px;height:14px;border-radius:50%;background:var(--ink);border:2px solid var(--card);transform:translateX(-50%)}
+.lh{display:flex;justify-content:space-between;font-size:12px;color:var(--mut);margin-top:8px}.lh b{display:block;color:var(--ink);font-size:13px}
+.lh div:last-child{text-align:right}.mid{text-align:center}
+.pill{font-size:12px;border-radius:999px;padding:2px 8px;background:var(--accsoft);color:var(--acc)}
+.txt{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line);font-size:14px}.txt:first-of-type{border-top:0}
+.txt .ic{width:18px;height:18px;color:var(--acc);margin-top:3px}.txt small{display:block;color:var(--mut)}
+.sw{position:relative;width:48px;height:28px;flex:none}.sw input{opacity:0;position:absolute;inset:0;margin:0;cursor:pointer;z-index:1}
+.sw i{position:absolute;inset:0;background:var(--line);border-radius:999px;transition:.2s}.sw i:after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;background:#fff;border-radius:50%;transition:.2s}
+.sw input:checked+i{background:var(--acc)}.sw input:checked+i:after{transform:translateX(20px)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+input[type=email]{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;margin:12px 0 4px}
+.note{font-size:12.5px;color:var(--mut)}.ok{color:var(--up);font-size:13px;margin-top:6px}
+.disc{font-size:12px;color:var(--mut);margin-top:24px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<script>
+const I={
+sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+stocks:'<path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/>',
+money:'<circle cx="8" cy="8" r="6"/><path d="M18.1 10.4A6 6 0 1 1 10.3 18"/><path d="M7 6h1v4"/>',
+sports:'<path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M18 2H6v7a6 6 0 0 0 12 0V2Z"/>',
+news:'<path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2M18 14h-8M15 18h-8M10 6h8v4h-8V6Z"/>',
+ent:'<path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3ZM6.2 5.3l3.1 3.9M12.4 3.4l3.1 4M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>',
+tech:'<rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>',
+life:'<path d="M12 2v2M4.9 4.9l1.4 1.4M20 12h2M2 12h2M17.7 6.3l1.4-1.4M16 16a4 4 0 1 0-7.7-1.5M17 20H8a4 4 0 0 1 0-8h.5"/>',
+mail:'<rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-10 7L2 7"/>',
+globe:'<circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20"/>',
+flag:'<path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 8 2a6 6 0 0 0 4-1v12a6 6 0 0 1-4 1c-3 0-5-2-8-2a6 6 0 0 0-4 1"/>',
+check:'<path d="M20 6 9 17l-5-5"/>',edit:'<path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/>',send:'<path d="m22 2-7 20-4-9-9-4ZM22 2 11 13"/>'};
+const ic=(n,c="")=>`<svg class="ic ${c}" viewBox="0 0 24 24">${I[n]}</svg>`;
+
+let D={in:{},world:{}},UPD="";
+const CUR={in:"₹",world:"$"};
+const T=(id,l)=>[id,l];
+const C=[
+{id:"stocks",n:"Stocks & Markets",d:"Indices, giants, tech",i:"stocks",in:[T("nifty","Nifty 50"),T("sensex","Sensex"),T("banknifty","Bank Nifty"),T("reliance","Reliance"),T("tcs","TCS"),T("hdfc","HDFC Bank"),T("infy","Infosys"),T("sbi","SBI"),T("itc","ITC"),T("tatam","Tata Motors")],
+ world:[T("spx","S&P 500"),T("ndx","Nasdaq 100"),T("aapl","Apple"),T("msft","Microsoft"),T("nvda","Nvidia"),T("googl","Alphabet"),T("amzn","Amazon"),T("tsla","Tesla"),T("meta","Meta")]},
+{id:"money",n:"Commodities & Money",d:"Gold, forex, IPOs",i:"money",in:[T("gold","Gold"),T("usdinr","USD-INR"),T("ipo","IPOs & GMP"),T("mf","Mutual funds / SIP"),T("rbi","RBI & Budget"),T("fuel","Petrol / Diesel")],world:[T("gold","Gold"),T("btc","Bitcoin"),T("fed","Fed & rates"),T("oil","Crude oil")]},
+{id:"sports",n:"Sports",d:"Cricket and more",i:"sports",in:[T("ipl","IPL"),T("india","Team India"),T("wpl","WPL"),T("ranji","Ranji Trophy"),T("isl","ISL football"),T("kabaddi","Pro Kabaddi")],world:[T("epl","Premier League"),T("ucl","Champions League"),T("nba","NBA"),T("f1","Formula 1"),T("tennis","Tennis")]},
+{id:"news",n:"News",d:"National to global",i:"news",in:[T("nat","National"),T("state","Andhra & Telangana"),T("biz","Business"),T("pol","Politics"),T("startup","Startups")],world:[T("us","US"),T("eu","Europe"),T("asia","Asia"),T("climate","Climate"),T("geo","Geopolitics")]},
+{id:"ent",n:"Entertainment",d:"Movies, OTT, music",i:"ent",in:[T("tolly","Tollywood"),T("bolly","Bollywood"),T("kolly","Kollywood"),T("molly","Mollywood"),T("ott","OTT releases"),T("box","Box office")],world:[T("holly","Hollywood"),T("stream","Streaming"),T("music","Music"),T("kdrama","K-drama")]},
+{id:"tech",n:"Tech & Careers",d:"Startups, jobs, AI",i:"tech",in:[T("istart","Indian startups"),T("govjobs","Govt jobs & exams"),T("itjobs","IT jobs"),T("ai","AI news")],world:[T("wai","AI & LLMs"),T("bigtech","Big Tech"),T("space","Space"),T("cyber","Cybersecurity")]},
+{id:"life",n:"Daily Life",d:"Weather, festivals",i:"life",in:[T("wx","Weather by city"),T("monsoon","Monsoon alerts"),T("fest","Festivals & Panchang"),T("train","Train / travel")],world:[T("wx","Weather by city"),T("travel","Travel alerts")]}];
+
+let S={market:"in",cats:[],subs:{in:[],world:[]},emailOn:false,email:"",view:"cats",msg:""};
+try{const r=localStorage.getItem("subah");if(r){S=Object.assign(S,JSON.parse(r));if(S.view==="digest"&&!S.cats.length)S.view="cats"}}catch(e){}
+const save=()=>{try{localStorage.setItem("subah",JSON.stringify(S))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=n=>n.toLocaleString(S.market==="in"?"en-IN":"en-US",{maximumFractionDigits:n<1000?2:0});
+
+function head(){return `<header><div class="logo">${ic("sun")}Subah</div>
+<div class="seg" role="group" aria-label="Market">
+<button class="${S.market==="in"?"on":""}" data-m="in">${ic("flag")}India</button>
+<button class="${S.market==="world"?"on":""}" data-m="world">${ic("globe")}World</button></div></header>`}
+
+function stockCard(id){const d=D[S.market][id];if(!d)return"";const[n,lo,cu,hi]=d,p=Math.max(0,Math.min(100,(cu-lo)/(hi-lo)*100)),off=((hi-cu)/hi*100).toFixed(1),cs=CUR[S.market];
+return `<div class="card st" style="margin:0"><div class="nm"><span>${esc(n)}</span><span class="pill">${off}% below all-time high</span></div>
+<div class="px">${cs}${fmt(cu)}</div><div class="rng"><div class="dot" style="left:${p}%"></div></div>
+<div class="lh"><div>All-time low<b>${cs}${fmt(lo)}</b></div><div class="mid">Current<b>${cs}${fmt(cu)}</b></div><div>All-time high<b>${cs}${fmt(hi)}</b></div></div></div>`}
+
+function picked(){const m=S.market,out=[];C.filter(c=>S.cats.includes(c.id)).forEach(c=>{const items=c[m].filter(([id])=>S.subs[m].includes(c.id+":"+id));if(items.length)out.push([c,items])});return out}
+
+function digestText(){const m=S.market,cs=CUR[m];let t=`Subah daily digest (${m==="in"?"India":"World"})\n\n`;
+picked().forEach(([c,items])=>{t+=c.n.toUpperCase()+"\n";items.forEach(([id,l])=>{const d=D[m][id];t+=d?`- ${d[0]}: ${cs}${fmt(d[2])} (all-time low ${cs}${fmt(d[1])}, all-time high ${cs}${fmt(d[3])})\n`:`- ${l}\n`});t+="\n"});return t}
+
+function render(){const a=document.getElementById("app"),m=S.market;let h=head();
+if(S.view==="cats"){
+h+=`<h1>What do you want in your morning?</h1><p class="sub">Pick one or more topics. Next, you’ll choose specifics.</p><div class="grid">`+
+C.map(c=>`<button class="cat ${S.cats.includes(c.id)?"on":""}" data-c="${c.id}">${ic(c.i)}<b>${c.n}</b><span>${c.d}</span></button>`).join("")+
+`</div><div class="bar" style="margin-top:22px"><button class="cta" data-go="subs" ${S.cats.length?"":"disabled"}>Continue ${ic("check")}</button></div>`}
+else if(S.view==="subs"){
+h+=`<h1>Choose your ${m==="in"?"Indian market":"world"} interests</h1><p class="sub">Use the India / World switch above. Choices are saved for each.</p>`+
+C.filter(c=>S.cats.includes(c.id)).map(c=>`<h2>${ic(c.i)}${c.n}</h2><div class="chips">`+c[m].map(([id,l])=>`<button class="chip ${S.subs[m].includes(c.id+":"+id)?"on":""}" data-s="${c.id}:${id}">${esc(l)}</button>`).join("")+`</div>`).join("")+
+`<div class="bar"><button class="cta ghost" data-go="cats">Back</button><button class="cta" data-go="digest">Show my digest ${ic("check")}</button></div>`}
+else{
+const p=picked();h+=`<h1>Your digest</h1><p class="sub">${new Date().toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long"})} · ${m==="in"?"India":"World"} view</p>
+<div class="bar" style="margin:0 0 16px"><button class="cta ghost" data-go="subs">${ic("edit")}Edit interests</button></div>`;
+if(!p.length)h+=`<div class="card">Nothing selected for the ${m==="in"?"India":"World"} view yet. Use “Edit interests” to add some.</div>`;
+p.forEach(([c,items])=>{const st=items.filter(([id])=>D[m][id]),tx=items.filter(([id])=>!D[m][id]);
+h+=`<h2>${ic(c.i)}${c.n}</h2>`;if(st.length)h+=`<div class="stocks">${st.map(([id])=>stockCard(id)).join("")}</div>`;
+if(tx.length)h+=`<div class="card" style="margin:12px 0 22px">${tx.map(([id,l])=>`<div class="txt">${ic(c.i)}<div><b>${esc(l)}</b><small>No live data yet for this item.</small></div></div>`).join("")}</div>`;
+if(!st.length&&!tx.length)h+=""});
+h+=`<div class="card"><div class="row"><div style="display:flex;gap:10px;align-items:center">${ic("mail")}<div><b>Email me this summary</b><div class="note">${S.emailOn?"On: digest goes to your Gmail":"Off: no email will be sent"}</div></div></div>
+<label class="sw"><input type="checkbox" id="em" ${S.emailOn?"checked":""} aria-label="Email summary"><i></i></label></div>`;
+if(S.emailOn)h+=`<input type="email" id="eml" placeholder="you@gmail.com" value="${esc(S.email)}"><div class="bar"><button class="cta" id="snd">${ic("send")}Send now</button></div>
+<div class="note" style="margin-top:8px">“Send now” opens a ready-made draft in your mail app. Automatic daily email is controlled by email_enabled in config.json.</div>${S.msg?`<div class="ok">${esc(S.msg)}</div>`:""}`;
+h+=`</div><div class="disc">Live prices from Yahoo Finance · updated ${UPD||"not loaded yet"}. Not investment advice.</div>`}
+a.innerHTML=h;
+const q=(s,f)=>a.querySelectorAll(s).forEach(f);
+q("[data-m]",b=>b.onclick=()=>{S.market=b.dataset.m;save();render()});
+q("[data-c]",b=>b.onclick=()=>{const i=S.cats.indexOf(b.dataset.c);i<0?S.cats.push(b.dataset.c):S.cats.splice(i,1);save();render()});
+q("[data-s]",b=>b.onclick=()=>{const l=S.subs[S.market],i=l.indexOf(b.dataset.s);i<0?l.push(b.dataset.s):l.splice(i,1);save();render()});
+q("[data-go]",b=>b.onclick=()=>{S.view=b.dataset.go;S.msg="";save();render();scrollTo(0,0)});
+const em=a.querySelector("#em");if(em)em.onchange=()=>{S.emailOn=em.checked;S.msg="";save();render()};
+const e=a.querySelector("#eml");if(e)e.oninput=()=>{S.email=e.value.trim();save()};
+const sd=a.querySelector("#snd");if(sd)sd.onclick=()=>{if(!/^\S+@\S+\.\S+$/.test(S.email)){S.msg="Enter a valid email address first.";render();return}
+location.href=`mailto:${encodeURIComponent(S.email)}?subject=${encodeURIComponent("Your Subah digest")}&body=${encodeURIComponent(digestText())}`;S.msg="Draft opened in your mail app.";save();render()}}
+render();fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{D=j;UPD=j.updated;render()}).catch(()=>{});
+</script>
+</body>
+</html>
