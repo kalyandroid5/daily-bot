@@ -51,20 +51,38 @@ TOPICS = {
 }
 DEFAULT_CITY = {"name": "Hyderabad", "lat": 17.385, "lon": 78.487}
 
-def feed(q, market):
-    hl, gl, ceid = ("en-IN", "IN", "IN:en") if market == "in" else ("en-US", "US", "US:en")
-    url = "https://news.google.com/rss/search?q=" + urllib.parse.quote(q + " when:3d") + f"&hl={hl}&gl={gl}&ceid={ceid}"
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    root = ET.fromstring(urllib.request.urlopen(req, timeout=20).read())
+def _parse(raw):
     out = []
-    for it in root.iter("item"):
+    for it in ET.fromstring(raw).iter("item"):
         t, src = (it.findtext("title") or "").strip(), (it.findtext("source") or "").strip()
+        if not src:
+            for ch in it:
+                if ch.tag.lower().endswith("source") and ch.text:
+                    src = ch.text.strip()
         if src and t.endswith(" - " + src):
             t = t[:-len(src) - 3]
         out.append({"t": t, "l": it.findtext("link") or "", "s": src})
         if len(out) == 3:
             break
     return out
+
+def _get(url):
+    ua = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
+    return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": ua, "Accept-Language": "en"}), timeout=20).read()
+
+def feed(q, market):
+    hl, gl, ceid, mkt = ("en-IN", "IN", "IN:en", "en-IN") if market == "in" else ("en-US", "US", "US:en", "en-US")
+    google = "https://news.google.com/rss/search?q=" + urllib.parse.quote(q + " when:3d") + f"&hl={hl}&gl={gl}&ceid={ceid}"
+    bing = "https://www.bing.com/news/search?q=" + urllib.parse.quote(q) + f"&format=rss&setmkt={mkt}"
+    err = None
+    for u in (google, bing):  # Google first, Bing as backup
+        try:
+            r = _parse(_get(u))
+            if r:
+                return r
+        except Exception as e:
+            err = e
+    raise ValueError(f"no headlines ({err})")
 
 def weather(c):
     u = (f"https://api.open-meteo.com/v1/forecast?latitude={c['lat']}&longitude={c['lon']}&current=temperature_2m"
@@ -75,19 +93,19 @@ def weather(c):
     return [{"t": t, "l": "", "s": "Open-Meteo"}]
 
 def build_news(city):
-    news = {"in": {}, "world": {}}
+    news, errs = {"in": {}, "world": {}}, []
     def run(j):
         m, i, q = j
         try:
             return m, i, (weather(city) if i == "wx" else feed(q, m))
         except Exception as e:
-            print(f"[warn] news {m}/{i}: {e}"); return m, i, []
+            print(f"[warn] news {m}/{i}: {e}"); errs.append(f"{m}/{i}: {e}"); return m, i, []
     jobs = [(m, i, q) for m, d in TOPICS.items() for i, q in d.items()]
     with ThreadPoolExecutor(8) as ex:
         for m, i, r in ex.map(run, jobs):
             if r:
                 news[m][i] = r
-    return news
+    return news, errs[:4]
 
 CITY = DEFAULT_CITY
 
@@ -99,7 +117,7 @@ def build_data():
                 out[m][id_] = [name] + fetch(tk)
             except Exception as e:  # one bad ticker must not kill the digest
                 print(f"[warn] {m}/{id_} ({tk}): {e}")
-    out["news"] = build_news(CITY)
+    out["news"], out["news_errors"] = build_news(CITY)
     return out
 
 def build_email(data, cfg):
@@ -151,4 +169,3 @@ if __name__ == "__main__":
         send(cfg, *build_email(data, cfg)); print("Email sent to", cfg["to"])
     else:
         print("Email is OFF in config.json - nothing sent")
-
