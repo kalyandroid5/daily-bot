@@ -5,6 +5,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: digest
+  cancel-in-progress: false
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -17,6 +20,15 @@ jobs:
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
-      - run: |
-          git config user.name "subah-bot"; git config user.email "bot@users.noreply.github.com"
-          git add data.json; git diff --cached --quiet || git commit -m "Update data" && git push
+      - name: Save data.json
+        run: |
+          git config user.name "subah-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data.json
+          if git diff --cached --quiet; then
+            echo "No changes to save"
+          else
+            git commit -m "Update data"
+            git pull --rebase origin main
+            git push
+          fi
