@@ -19,7 +19,7 @@ svg.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;strok
 .seg{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px}
 .seg button{border:0;background:none;color:var(--mut);padding:6px 14px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer;display:flex;gap:6px;align-items:center}
 .seg button.on{background:var(--acc);color:#fff}
-h1{font-size:26px;margin:6px 0 4px}p.sub{color:var(--mut);margin:0 0 18px}
+h1{font-size:26px;margin:6px 0 4px}a{color:var(--ink)}.txt small{margin-top:2px}p.sub{color:var(--mut);margin:0 0 18px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
 .cat{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:18px 14px;text-align:left;cursor:pointer;color:var(--ink);font:inherit;display:flex;flex-direction:column;gap:8px}
 .cat .ic{width:28px;height:28px;color:var(--acc)}.cat b{font-size:16px}.cat span{font-size:13px;color:var(--mut)}
@@ -68,7 +68,7 @@ flag:'<path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 8 2a6 6 0 0 0 4-1v1
 check:'<path d="M20 6 9 17l-5-5"/>',edit:'<path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/>',send:'<path d="m22 2-7 20-4-9-9-4ZM22 2 11 13"/>'};
 const ic=(n,c="")=>`<svg class="ic ${c}" viewBox="0 0 24 24">${I[n]}</svg>`;
 
-let D={in:{},world:{}},UPD="";
+let D={in:{},world:{},news:{}},UPD="";
 const CUR={in:"₹",world:"$"};
 const T=(id,l)=>[id,l];
 const C=[
@@ -87,6 +87,11 @@ const save=()=>{try{localStorage.setItem("subah",JSON.stringify(S))}catch(e){}};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=n=>n.toLocaleString(S.market==="in"?"en-IN":"en-US",{maximumFractionDigits:n<1000?2:0});
 
+const hl=id=>{const a=((D.news||{})[S.market]||{})[id]||[];return a.length?a.map(x=>`<small>${x.l?`<a href="${esc(x.l)}" target="_blank" rel="noopener">${esc(x.t)}</a>`:esc(x.t)}${x.s?` · ${esc(x.s)}`:""}</small>`).join(""):"<small>No live data yet for this item.</small>"};
+let W="";
+async function loadWx(){const c=S.city||{name:"Hyderabad",lat:17.385,lon:78.487};try{const r=await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${c.lat}&longitude=${c.lon}&current=temperature_2m&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto`);const j=await r.json(),d=j.daily;W=`${Math.round(j.current.temperature_2m)}°C now · high ${Math.round(d.temperature_2m_max[0])}° / low ${Math.round(d.temperature_2m_min[0])}° · rain chance ${d.precipitation_probability_max[0]}%`}catch(e){W="Weather unavailable right now."}render()}
+async function setCity(q){q=q.trim();if(!q)return;try{const r=await fetch("https://geocoding-api.open-meteo.com/v1/search?count=1&name="+encodeURIComponent(q));const j=await r.json(),g=j.results&&j.results[0];if(!g){W="City not found. Try another spelling.";render();return}S.city={name:g.name+(g.admin1?", "+g.admin1:""),lat:g.latitude,lon:g.longitude};save();W="";render();loadWx()}catch(e){W="Could not look up that city.";render()}}
+const wxBlock=()=>`<small>${esc((S.city||{name:"Hyderabad"}).name)}: ${esc(W||"loading…")}</small><div style="display:flex;gap:6px;margin-top:8px"><input id="cty" placeholder="Change city, e.g. Warangal" style="flex:1;min-width:0;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit"><button class="cta" id="ctyb" style="padding:8px 14px">Set</button></div>`;
 function head(){return `<header><div class="logo">${ic("sun")}Subah</div>
 <div class="seg" role="group" aria-label="Market">
 <button class="${S.market==="in"?"on":""}" data-m="in">${ic("flag")}India</button>
@@ -117,7 +122,7 @@ const p=picked();h+=`<h1>Your digest</h1><p class="sub">${new Date().toLocaleDat
 if(!p.length)h+=`<div class="card">Nothing selected for the ${m==="in"?"India":"World"} view yet. Use “Edit interests” to add some.</div>`;
 p.forEach(([c,items])=>{const st=items.filter(([id])=>D[m][id]),tx=items.filter(([id])=>!D[m][id]);
 h+=`<h2>${ic(c.i)}${c.n}</h2>`;if(st.length)h+=`<div class="stocks">${st.map(([id])=>stockCard(id)).join("")}</div>`;
-if(tx.length)h+=`<div class="card" style="margin:12px 0 22px">${tx.map(([id,l])=>`<div class="txt">${ic(c.i)}<div><b>${esc(l)}</b><small>No live data yet for this item.</small></div></div>`).join("")}</div>`;
+if(tx.length)h+=`<div class="card" style="margin:12px 0 22px">${tx.map(([id,l])=>`<div class="txt">${ic(c.i)}<div style="flex:1;min-width:0"><b>${esc(l)}</b>${id==="wx"?wxBlock():hl(id)}</div></div>`).join("")}</div>`;
 if(!st.length&&!tx.length)h+=""});
 h+=`<div class="card"><div class="row"><div style="display:flex;gap:10px;align-items:center">${ic("mail")}<div><b>Email me this summary</b><div class="note">${S.emailOn?"On: digest goes to your Gmail":"Off: no email will be sent"}</div></div></div>
 <label class="sw"><input type="checkbox" id="em" ${S.emailOn?"checked":""} aria-label="Email summary"><i></i></label></div>`;
@@ -132,9 +137,11 @@ q("[data-s]",b=>b.onclick=()=>{const l=S.subs[S.market],i=l.indexOf(b.dataset.s)
 q("[data-go]",b=>b.onclick=()=>{S.view=b.dataset.go;S.msg="";save();render();scrollTo(0,0)});
 const em=a.querySelector("#em");if(em)em.onchange=()=>{S.emailOn=em.checked;S.msg="";save();render()};
 const e=a.querySelector("#eml");if(e)e.oninput=()=>{S.email=e.value.trim();save()};
+const cb=a.querySelector("#ctyb");if(cb){const inp=a.querySelector("#cty");cb.onclick=()=>setCity(inp.value);inp.onkeydown=e=>{if(e.key==="Enter")setCity(inp.value)}}
 const sd=a.querySelector("#snd");if(sd)sd.onclick=()=>{if(!/^\S+@\S+\.\S+$/.test(S.email)){S.msg="Enter a valid email address first.";render();return}
 location.href=`mailto:${encodeURIComponent(S.email)}?subject=${encodeURIComponent("Your Subah digest")}&body=${encodeURIComponent(digestText())}`;S.msg="Draft opened in your mail app.";save();render()}}
-render();fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{D=j;UPD=j.updated;render()}).catch(()=>{});
+render();fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{D=j;UPD=j.updated;render()}).catch(()=>{});loadWx();
 </script>
 </body>
 </html>
+
