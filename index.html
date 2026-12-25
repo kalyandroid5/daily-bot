@@ -87,7 +87,7 @@ const save=()=>{try{localStorage.setItem("subah",JSON.stringify(S))}catch(e){}};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=n=>n.toLocaleString(S.market==="in"?"en-IN":"en-US",{maximumFractionDigits:n<1000?2:0});
 
-const hl=id=>{const a=((D.news||{})[S.market]||{})[id]||[];return a.length?a.map(x=>`<small>${x.l?`<a href="${esc(x.l)}" target="_blank" rel="noopener">${esc(x.t)}</a>`:esc(x.t)}${x.s?` · ${esc(x.s)}`:""}</small>`).join(""):"<small>No live data yet for this item.</small>"};
+const hl=id=>{const a=((D.news||{})[S.market]||{})[id]||[];return a.length?a.map(x=>`<small>${x.l?`<a href="${esc(x.l)}" target="_blank" rel="noopener">${esc(x.t)}</a>`:esc(x.t)}${x.s?` · ${esc(x.s)}`:""}</small>`).join(""):`<small>${D.news&&Object.keys(D.news).length?"No headlines found for this topic right now.":"news is missing in data.json: update digest.py on GitHub and re-run the workflow."}</small>`};
 let W="";
 async function loadWx(){const c=S.city||{name:"Hyderabad",lat:17.385,lon:78.487};try{const r=await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${c.lat}&longitude=${c.lon}&current=temperature_2m&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto`);const j=await r.json(),d=j.daily;W=`${Math.round(j.current.temperature_2m)}°C now · high ${Math.round(d.temperature_2m_max[0])}° / low ${Math.round(d.temperature_2m_min[0])}° · rain chance ${d.precipitation_probability_max[0]}%`}catch(e){W="Weather unavailable right now."}render()}
 async function setCity(q){q=q.trim();if(!q)return;try{const r=await fetch("https://geocoding-api.open-meteo.com/v1/search?count=1&name="+encodeURIComponent(q));const j=await r.json(),g=j.results&&j.results[0];if(!g){W="City not found. Try another spelling.";render();return}S.city={name:g.name+(g.admin1?", "+g.admin1:""),lat:g.latitude,lon:g.longitude};save();W="";render();loadWx()}catch(e){W="Could not look up that city.";render()}}
@@ -128,7 +128,7 @@ h+=`<div class="card"><div class="row"><div style="display:flex;gap:10px;align-i
 <label class="sw"><input type="checkbox" id="em" ${S.emailOn?"checked":""} aria-label="Email summary"><i></i></label></div>`;
 if(S.emailOn)h+=`<input type="email" id="eml" placeholder="you@gmail.com" value="${esc(S.email)}"><div class="bar"><button class="cta" id="snd">${ic("send")}Send now</button></div>
 <div class="note" style="margin-top:8px">“Send now” opens a ready-made draft in your mail app. Automatic daily email is controlled by email_enabled in config.json.</div>${S.msg?`<div class="ok">${esc(S.msg)}</div>`:""}`;
-h+=`</div><div class="disc">Live prices from Yahoo Finance · updated ${UPD||"not loaded yet"}. Not investment advice.</div>`}
+h+=`</div><div class="disc">Live prices from Yahoo Finance · updated ${UPD||"not loaded yet"}.${(D.news_errors||[]).length?` News feed errors: ${esc(D.news_errors.join("; "))}.`:""} Not investment advice.</div>`}
 a.innerHTML=h;
 const q=(s,f)=>a.querySelectorAll(s).forEach(f);
 q("[data-m]",b=>b.onclick=()=>{S.market=b.dataset.m;save();render()});
@@ -144,4 +144,3 @@ render();fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{D=j;UP
 </script>
 </body>
 </html>
-
