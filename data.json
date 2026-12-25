@@ -1,5 +1,5 @@
 {
- "updated": "24 Dec 2026 23:41 UTC",
+ "updated": "25 Dec 2026 00:37 UTC",
  "in": {
   "nifty": [
    "Nifty 50",
@@ -132,8 +132,862 @@
   "btc": [
    "Bitcoin",
    171.51,
-   49298.85,
+   49204.63,
    126198.07
   ]
- }
+ },
+ "news": {
+  "in": {
+   "ipl": [
+    {
+     "t": "Jamie Smith Auction Price & Team - IPL 2026",
+     "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41cmFfRUtwQU1OYXNhemUzcGktc1VYTG5NQjI1RElVN2tkNHdpTVNGQjRCNWJLTHFuLUM3MDRTQUl6Q2RfTUNjZHVyREppWkpSd3pWVlFoNVZZZWF6ZzNGclhwQ0lvbTFYS20yQTJnandvTk8xZE91ME1R?oc=5",
+     "s": "Cricbuzz"
+    },
+    {
+     "t": "Liam Livingstone Auction Price & Team - IPL 2027",
+     "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBDYlRWbDRGQkZ4MEwxWVFRTVhUMXRIdGl5dGYxMm5WbXFscjFwWmFUeVdvSWxwWkoxWDh3bS1QY1M3N21ZU0pNdzloNEpqQU9FemYybkxSSVhIU3ppXy1QMzlrX3R2eGFGeEpjSElVc0tLdzR2RkhqZFpB?oc=5",
+     "s": "Cricbuzz"
+    },
+    {
+     "t": "Cricket match squads | RCB vs GT, Qualifier 1, IPL 2026",
+     "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMk9wUWlmSzVSczdWTFZkTWhNaGwzVWh3dm43cFZnQ0ozWlNzM3JBMFpxcHk4Qzl0U2c2Y0Q5N3cwcEdYTlRuQzNYOWVqQ2tuXzRDMVBLQmR0TmZJM2NiVWhnWEhTaHpELWQxeHFPSHlVN01VMTczQzVKX2Z3d1FDYWpobk9oWWVWMVFUdjJFSlBHSzZfZDFPUm1IYjRKaXZoNzBv?oc=5",
+     "s": "Cricbuzz"
+    }
+   ],
+   "india": [
+    {
+     "t": "Asian Games: Indian Women’s Cricket Team Wins Country’s First Gold in Aichi-Nagoya, Medal Tally Rises to 7",
+     "l": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbXc4Z3B2OXhlUVRLVnQwc2VRbnp3MXhxWG1YNy1yTi1mWk1yNG11MWRyNVNPSlVuQjdEQ0FCSXBEdW9vUm02ZENvaUZ6M3ZFT21OYkt4eTNaN3o1ZzRCOVJNMzNwMDFwWHRiRjFJTW5uSGJaUHpZR3VNNFhhTUE1bVF2QTZPVVNvLUJZMXUzajl4STRKMVpCMExsT0s3NkFIMThFeHBnQlhMSkNlY2o3QXlzVDU4VC1UbVItaHpRY1hHU0pqN2p3?oc=5",
+     "s": "News On AIR"
+    },
+    {
+     "t": "Asian Games 2026: Team India enters men’s cricket semis after Afghanistan match washout",
+     "l": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQnRNNHBlNjFFRzZPQzR6WXBSbXZSc3NpTTJnQ3Q3d3Vtc3pqSWFkWnVCTmZiQU4tQTI4bl9aTWpqYVR0emljX2VzQ0lEVWRJXzZCVW9BcTdKQnk1LUJVcy11SFNtbGsyVzV1MDlKUEJSLXJaa1NRREpncGQxajlicTFPTXh3VE9xU1dmbnB5WkZGNTNseU9UeFBzSGJhcDZnWXFGaFR1U01fRTZtX09QSg?oc=5",
+     "s": "DD News"
+    },
+    {
+     "t": "Cricket match squads | JPN vs IND, One-off T20I, India tour of Japan, 2026",
+     "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQnN3ak1wbDJNNGdWMnI3ZG41LVQ4YW84MUdibUxId3B5TXVRM0w4MTlEbjhodHc2SnZLM0k0YXY3UlgwbE9aTzVJRVMzXzZnTmhqenppV2pmWExpNXlPRUI1TG0zUjZJQWVxU1dzUkl1MUNCWE9mMHZmc1dfcU0tS2NTcWdjSlc2b24zckVFN3pnUzBNNENwQVVkbzdMd0dwZGxJ?oc=5",
+     "s": "Cricbuzz"
+    }
+   ],
+   "wpl": [
+    {
+     "t": "Nicola Carey Scores 148 and Takes 3 for 27 as Tasmania Beat Victoria in WNCL",
+     "l": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNDJ2MEhpNEpObTFPdTBWNUdqeE5QcTJIUUh0c3NFR3l2RnJhLTVkaUNQNGJTTTNvZEd2SEZmbHAyQVd5VmJDaGdVZkxudzNjVElYemVUNkY5SjFDUDl6eUYyTzRwckpLN3VTWUdSaFhFUFhxQ0tOdkdsMDlvRTctV1ZzUnlMSVZfQUtnUjlXRHdvS0tidjRYUVBpRGlZT01uMnNPZ3dkOVRsWS1XVjNTUlUwWUZGaDAzSGN0TVlDakRxWmtjc3UtaUdkNlY3QQ?oc=5",
+     "s": "Female Cricket"
+    },
+    {
+     "t": "Auction Tracker WPL 2027: Purse, Rules & Format Explained",
+     "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MNDBnUmJYMDBSeFNEbUJIbE5OaVo5UnN6TEcwRlQ4Z3pGalU5UjRDRldsY044UVpsem40aER4TzdOMlp3Y0tPbUJZMVdSbko4c2FQUGdGOGVBWHJ5TjgtbEp4cmRNdU44WDVqWlpB?oc=5",
+     "s": "Cricbuzz"
+    },
+    {
+     "t": "Cricket match squads | RCBW vs MIW, 1st Match, Women's Premier League 2027",
+     "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcjdYRVVNbjFseFBDbUVJSnNZQlpNZ1piSFhOX1kzRWFhTmhBaDVBMEliWjRxOUd2WHg3alV6X2dzTHY4cUVfR29vVG53cjRqaEs3Vm5YQnlaampDdExVQ25YY3Y3N3ZTdUpPVlEzNVJpUEh2bTlRSXlvT2J5N2N0MlJ0cEVwREdxXzNvbUE4SDc5Ujl1djRJYkVTdG1XYTZNUmJn?oc=5",
+     "s": "Cricbuzz"
+    }
+   ],
+   "ranji": [
+    {
+     "t": "Ranji Trophy Elite 2026-27 Points Table",
+     "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMGluRUI0SXhxaFI2Q092bnlLWE1TUFdVUUs0YlJuUXVmTzloT1lJLWRNbGFzYXlBcnZaR3VLZVNqWmg3SURRcWZ3M0tTMHc0U0Y2bXByeXJUWkFHaXA4TXlhU1RwMjJ3VUEwNGJIb0VlakVOYlBtWmtQYUhzNlR4U0FZamZtYmM5QVoxaUxR?oc=5",
+     "s": "Cricbuzz"
+    },
+    {
+     "t": "Ranji Trophy Elite 2026-27 photo galleries",
+     "l": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUGRmYlFOdmJkTGNlM3hJTm5IaTcwekNmeHFLMERTaTJ0ZFNEZTBWZndISGwybzFFdkdHZDVUc1ZmX0pNTVN3Ykh0b3h5OWhENmVCTXBES3JIZjJmdVhLUkN3Z01vQXhnTVZkWDk5QURsZEllMGRWTkpzLUhYMWZYUTFPMXJvQQ?oc=5",
+     "s": "Cricbuzz"
+    },
+    {
+     "t": "Ranji Trophy Plate 2026-27 Points Table",
+     "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQkhFdnJ3X3MzZWIxRUViNmFaeEpINDkyZFYtendSY2c1S3JiRkx4YlhDdlZYdVY4eGNzekw0NFZrVXo3eXVrSFNzUUYxZ3hOdnpKNUZMM2RNMWlBN2l1Y0hVSW9PWDRrY1I4LWpTV2lTVk1WaFVRckw0ZjFvMXZWSHJ1WWVCd19SSFNhRTN3?oc=5",
+     "s": "Cricbuzz"
+    }
+   ],
+   "isl": [
+    {
+     "t": "ISL 2026/27: Chennaiyin FC signs Adison Singh to bolster squad",
+     "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZDV0ejF3Nng0YjNlQkozZlZ0RnRnQ0ppRFFHbTBWZGZKTl9tZDlYU3FvUUlsNnhnVllmYWptMXpJQ1dDNHdNSmNyaFJfSlZhOWlZWmlqNDVlTjlyZUtlOXJxVXhvN3B0TEJKOGlvX0pLTHVsV2o3cjJkM21pWWFWem5hcTgyNjZnRjZqLVZTMDFha1NlU09KLVVZekV4MXBKYVJIOFZkVVQtXzJfSGI3MjRBWnBnbmVGMHJmRWtvcVgwckFPQXBPVFdkR3VtX2PSAdYBQVVfeXFMT3BSZUFUZnI0dzJDX2tvNkwyMDZPSzFMNVk2dG9MTjR3VzB5aENWUVFkY2hRc2Z6cmZVb2JFa3FTaHp2QXhLUXp1bXhmaGVsbnVTU0FkUXljdnd1ZGRSMi14MVN2OFp1WHFWSmpfbWpyRHBGekcxbmVHc0tDYXZ2ZnBFLUxvWFhzdloxZFo3cjhmRnZZREFOeXlLbHV3NVZLdTU0NkVGWkJxVXRBa2pBQjNpblRjSkF6Yno5ZFlJTFRmQ01pUXg0cW1HeEsyR0xWdTlSOE9nZw?oc=5",
+     "s": "Sportstar"
+    },
+    {
+     "t": "ISL points table 2026/27: Updated standings, latest fixture schedule for Indian Super League",
+     "l": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcEQyUXdsRXhHMkc0dGVlaTdraElwejdpS0s1WTVmYVNFLXBVSGdtSFBraHBqQnUxNl8yb3FMUk1yeENncW1ldVBENUx3TENjMVRQbUU0QW01MW9KRndiaEtycW1rNHhaUE1lczZzYUtHSHZPV18wbnFvcGwxN2ZKN2RnZG9tZzhHelZNWDZ2S2xiNURnUm13VjRfd2J3WFhMX3RxclpWVTdYQUNfZnkxbFlpRFNCM1JMRGtTWWNWc1ZKdVZfWWFQSG9XWEd3UV9VZWxUU3VRREJpYV9RRDFxWktoeXg?oc=5",
+     "s": "Sporting News"
+    },
+    {
+     "t": "ISL 2026-27: Top 10 Indian Players from Gameweek 11",
+     "l": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVmlKSGFXYnFWamFZc3liRFV0NDROaHZVVE9HY1R6eXNjcFQxN0g0WHJoRDNqcjRRMlZXaFBobUoweGVUOTlVLWpQOTdpVFViM0dPWEFEdnpoVXRnOGtmd2F5amF1aU96Tm11Sml4NHFITjFha1VCdXJnZnpMLUdoRFhQNjhhZGQ3cGtBQVNZblFyWjljSkJfLW1OVQ?oc=5",
+     "s": "Khel Now"
+    }
+   ],
+   "kabaddi": [
+    {
+     "t": "Fan’s Choice Favourite Running Hand Touch from PKL Season 12 | Devank Dalal",
+     "l": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYXBETzdIbGhxSE1FZ290ZWl4bE5mUTI5eFd1THB6SVN6NThTa0J3S2ZINU83UDZHdHBkR21HTnBaS0pGeHV2RTg4RjRHWmozRmpRSElsSVo1elRUWnFWWjY5bHlWVGc5YVpRQWh4NnoxbDNTSW5IZFpjSmx4cGJjckZOS215OG5LM2NiLTNJam1vWk8wSU9GaFZ2OENEY2EyZ2U5aWtsd1FaeUxva2VVZ3R5TWFhYkVPYXBEeFJVVXRLaFE?oc=5",
+     "s": "Pro Kabaddi League"
+    },
+    {
+     "t": "PKL Best Defenders of the Last Three Seasons: Mohammadreza Shadloui, Nitesh Kumar and Navdeep",
+     "l": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BamJjdThxeDkwN181aER3dlZteWJHN20xc2ItZy1IOFh1OXZqWm9nTGx0Z1ZBajV4dkowUnhncFRtZVN3N0xyYXV3ZWdxYm5NV2hVeFdRM3Z1NjhtWUlpX09mSEQtaHRaWWE1OThBM2dxYjNNa0hwcWljLTlZZw?oc=5",
+     "s": "Pro Kabaddi League"
+    },
+    {
+     "t": "Top Defenders of the Last Three Seasons",
+     "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV2oyMGY2aGppLW5kRHR5MmhYeXp1Zkptck9KWW90M1NITXp0a0x1ZmVsZ2dFRTU1N2RVODU1Vnc0UTk4VVNBUHdzeUVQeko2R0JNWWdDNndpTHUteWIyUnRKWkN5MDRvTEZfUGV6OHVJQkxheGxkU0EyYmlBOHRkZzBVSm5KMVlmNXlCWUhuLU1SMkstdlFr?oc=5",
+     "s": "Pro Kabaddi League"
+    }
+   ],
+   "nat": [
+    {
+     "t": "India news: Dense fog descends over New Delhi",
+     "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY29idXZEbmJ3Q1FTMVVYRFlmbHBDZ1Bwb2tPaHpuX2hqTFc3RjI4bDl3T3BLMTNLdURPVlVGSmwtMVBiOGJ3c2lXSWV2UThCeU5NSldiclZDNC1mMDFJaU02Tm5tS3dkWGhlMHpaSWdOSm5Bdk9pYm9fMGtJa1JKaFlMSkVNUUU?oc=5",
+     "s": "DW.com"
+    },
+    {
+     "t": "Women’s Cricket: India beat South Africa by 154 runs to sweep ODI series 3-Nill",
+     "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWGw2NWlteFQ3UXdjaDlCV01PWEUxVHVHbE02LTBBTHNxcHVQdV85aVdzSFZfdGNEbm42eWZnRnFkd3Y0cUpCYjc3bVNlS1VYS1lkcXgxYVdHY1VjaU5GYWpDZmliSkV3ZlkzU1QxNEwwMmUxTEZZWVJwWGw0LThEV3VveDdjcTA?oc=5",
+     "s": "News On AIR"
+    },
+    {
+     "t": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News",
+     "l": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5",
+     "s": "NDTV"
+    }
+   ],
+   "state": [
+    {
+     "t": "PM Modi hails Cabinet's approval of railway projects in Odisha, highways expansion in Andhra Pradesh, Telangana",
+     "l": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNWWJZRVNGUzdIUkhmRjgwdU94SjhIZWxkVHhiOUcyV0lsZGZnZDduRzY3V3JKMk9qNXpqdXVLdmVGN3B1VWt3WkJ0VzRwaDF2TzBqRW1tMG12eHlGTjJ3OHhnUmY4SzhFdHBTU1NXc09VMWtVTXp4ZG5TU2JuVFhmd1F1TEsyQWQ2WE41Mm9OMHBzRWxnS1ZiZXh0QmRSNGZpcktFcE5hbW5qRkc0TkZJc2R2VkF5Qms4YzBLN3RZSnFxSGpOQkdJdXBkS3dybWVkcENaa1NyT29nZHZYSFVUNFFmcURFdGRia1djYUM3QV9LNlpaTDdSSEVud9IBggJBVV95cUxNdEU5RktiWTlfOXhXbEZNLTVnS3hrbHB0VkszN3B1U3lCY282cnhIS0QzSWU0eEplaGdRR0JSUnhoWHBKdHNYNnV1aHlBcExEMVJkelFReUJqY2RjY3hReHQ2ZHRpdU1LaktNTzJsN1ZoaXZtN2xIR3NiN1Vkak1KSVdqTm83MS00d1Q5OEZ6Q1Q3QUhURGVtT0VZUk42RFNlMm5IaDBRRC1HN0RFRnZlRGR6aXJvWHhlbjlNX0lfRGttYU10UFJDbEgxdXpQV01uY1lZTjIyUkdyekVPX2lrWk5LM19ER2RoWnZjYVBEYWtrNU11VDRYTFNpTHdkcVlWZGc?oc=5",
+     "s": "The Hindu"
+    },
+    {
+     "t": "Over 6 lakh girls in Andhra Pradesh, Telangana await ₹1 lakh benefit under two-child policy",
+     "l": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQOS1UNnlOTnM0ZmUxYmJaWUE2NTNXNFptenBwR2hpYUFFTFNYUUdYUDctM294Zzg3ZUV0cTFqb1RCYWt0dUphNG1TVVZhZ0NhbVMyN2RKNERoVk5ZbHZRQ2M3bmZJZkRaY0xOb3BaNlBhOGt5M0F0cENkNXVaMWlRb1A4cDRPZGd4OTFMR2tBUk1vdGFYajRpU2I2NGwyMjAzYy1JejdZQUFNNlZIRXF6TXluemVfQlQ2bVcwNGZNbXpkNVdybUtXZ1JNVzJGUTRJSllRSWxDa2UteVBzQVdYcjF2clR1allBZHVJM0k2dGxndTNYMmRDcmE2WdIBgAJBVV95cUxNSVFkOXVibzlzakFhcjZPa0w3RkNEWVo0N0FNeGp3Y2lFUjg0aUN6VENpZkk5MmdDX1hiaVFUTTdGRVoybzNaMll0QzBDTG9USkRYN1Vwak5pekVPQUUwQ2tRc2tNU3p2OXlGc2dkQmxMaUt6clNjMFlXNENqOXptZjJxZW5VTkRERmFfR3RLX2FZR25hRXV3N0FKbmJZUGdYamVNQXRucTlWZVQ0eFVYQ1M0cGlnaDBHTjR0S2lYZFpXMWdHT1Mwd0tPd2NzaGU0N1FMZXZrY2lmQmlLbHlfQ2pfOGtLalI0cUw4NGY4NHV6SEYwQnpWam41VTZMUUZT?oc=5",
+     "s": "The Times of India"
+    },
+    {
+     "t": "Tiger ‘Explorer’ re-enters Andhra Pradesh after wandering in Telangana’s Nalgonda",
+     "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeHF0Z0lnQkRra0NsQklqTHdnMGlyREJjaVhUR2JkendDTEJLT3gxZ05PemJoZzZLWEc5SGFfQmRJNUdtZHpyUGZxYzdIWTQ4QVhTOUJjSWQ3WlRVaEdRN08tOXdqbVY0bEd3dzc1NTRpQlpENjQ0N0NVclZMZjhILW9iMl9wZzk0N3E3ZHdQYkxLcElaRFZTM3dTamhlYzJVTTBUN3Y5anZoZw?oc=5",
+     "s": "Telangana Today"
+    }
+   ],
+   "biz": [
+    {
+     "t": "Bank of India suspends digital banking services amid persistent cyberattack attempts",
+     "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR0JuTVdyOUdhdHhDbEsyc0QxNTBMTFpTekRUYzRpQ0hsY0FwVTRGWEVDSWRGRERyeGhURm9Qdm8yMUNsR2dBT2JCX29FUy1PWVBiYTZ2aEhZUGtVVGdLWHJ5X3RNQV9lLXZCRmNBalMxbEVTN3RLVTVEY3BaaFVxSjVRSkVCSXNRb2UwemJFYUhPVTdKUTJIeGJURGlFY1hvX0HSAagBQVVfeXFMUDBwVUpvX3RyVUJmWEtON2w5V1JFTi1lVTRIY2xQZ0VLNndHMHlQNEc0WUJ2UnFneTdfZEZZeWNDaTVYLVM2WnJLUVMtbWE4bEtpaG5aZTdPZmFSaHp6MUoxY2RkMEFlLWdkandqYk9ITUhwVEhfR1liZlFoRl9jMXpqZXd4dndqVHVySjB0eWZZUFZqdUZqVldMdVl6eURrbGpyY1QwcUN3?oc=5",
+     "s": "The Indian Express"
+    },
+    {
+     "t": "FMC Wraps Up India Business Sale, Suspends Quarterly Dividends",
+     "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMnFEYmE3cy1tTFRzMHNWVFNzRXNQNjJuSVNPRTE2NzlWVl9pSkhBWFdOYV9sc3M3ZkdXMDVtZXFidHBGdFFDanppaDk3d1JtTXZfTGdxZ1NoeHJINzdYaHlpN2tac21SeEktUTFPWThFc2JaM2s2bDlyNmlXTjkwOFVCcGxsYjNhMW1sRWhuV3g4YzZhVGp6djJmWEpyeTBWNktLZTlBWEV0TjZFNWxhMDZaMW4tMzlJ?oc=5",
+     "s": "TradingView"
+    },
+    {
+     "t": "Marubeni Enters India’s Real Estate Asset Management Business Alongside MTK and Signs Memorandum of Understanding with KRL to Explore Broader Collaboration",
+     "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IWXNyb3VGY0o0MVhMNFpyN3lDV1ctSkhMZm5IdEVwOW5CNkxpRmF4TVBGclNqYXhGNXpNUi12UFQzeHdoVE1xb01oZUhGZHZxckJybWNOYmlLRnZFSjVZVkliNGJpazQ?oc=5",
+     "s": "Marubeni Corporation"
+    }
+   ],
+   "pol": [
+    {
+     "t": "Why Rahul Gandhi’s Solo Politics Could Weaken India’s Opposition",
+     "l": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeUozMTZXckc3MkoyWS1VY2RJNk5YZGJGOXdDbk9PYTZxRng1QVFpbWV5T3FEd0pVekRWbThWYi1yQWhsVnA5UlpKcWFaZzBQMFpBUVM5cFZpRG9qZE14Tk9xdWJ6Ym1EQ3JLdGM5V0JScGduR0oxX3FGOG9DamdSeXBPUWRDZnF6b3o2NTYtVldaMm1uLVdBbTVhd0FVNGJEWWQxcTVR0gGsAUFVX3lxTFBGVXBWRkZ3anBnN2hGNXRfRzgtU2hpZVhscVJWZlFiU2JrQnM1WC1xeGxnUUYybHl5TGpLZXhMNFVwdzY0RFFIUnIwMDRiLW5GRHhRUThLSzh1VmhBZ1hEeDhJb3NlS2J3dEVwZVp2YXpwMWFVdkJlak1UdUVBMnpzdG9LUFA0dzFoNEN0YW5NR3Y4Nm1ndUltWDFEbV92Tzk5VnRvZjRUYWs3czg?oc=5",
+     "s": "Frontline Magazine"
+    },
+    {
+     "t": "Sheikh Hasina’s Return Gambit: The Politics of Legitimacy and Survival",
+     "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3JuMW9hc2ptMWZZWlBTb1VyM1dMbzZ4VlIzMmZjNllDZ0NMOTVVbzRDS2liTVhqV3NhQ2xLenRmZjNkZTUwMjdBQ1RTR3VEcDQxZGpsSnU2TEctdWU3U0VUdmp1N01fWWhDOFY2OXp6N0xveGFWb1QzRjlleGg4aHZnWHR0cmZ3aEFoVnpoTUtDZTNnUTFDcnlpOWRpaVNzeGdld2JTRQ?oc=5",
+     "s": "orfonline.org"
+    },
+    {
+     "t": "India news: Dense fog descends over New Delhi",
+     "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY29idXZEbmJ3Q1FTMVVYRFlmbHBDZ1Bwb2tPaHpuX2hqTFc3RjI4bDl3T3BLMTNLdURPVlVGSmwtMVBiOGJ3c2lXSWV2UThCeU5NSldiclZDNC1mMDFJaU02Tm5tS3dkWGhlMHpaSWdOSm5Bdk9pYm9fMGtJa1JKaFlMSkVNUUU?oc=5",
+     "s": "DW.com"
+    }
+   ],
+   "startup": [
+    {
+     "t": "IIT Guwahati, NABARD launch ~$296K fund for Northeast India startups",
+     "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd1VTd3lFM0tvUzhKbTd4eFJFQzJKZ3lucHlPSFljbm9tM1gwcG1IeDl1MFI1RVMwQ0JrdDBpQ3lBN2FKZ3ZYVnhCUkJadEhMSFV1aWJ4UFkwUlU3dlBYV1hWM1JzdFdxaDRWYmFBb1hiY09EMExEZXhicWgxUW12Q1BtRVRvV08xb1pJcXJ2OWc4WFlwcVhuSDlKQ3p2SnF2?oc=5",
+     "s": "Dealroom"
+    },
+    {
+     "t": "India's startup funding market saw fewer deals but bigger bets in 2026",
+     "l": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNc3gtTXdIYnpTTnNwQnZyQzFnU0tOcUR6VVd3YTUtbWlCd19oaGFxX1ZSVncybnpBWnhkZVlVZURNLV9kUnBrMmk4dGtyal9vVGZ6NVhPRVFDU3dTdWFnN2NLYjMwbW1URkF6Rll2ZVBxLVpjbnVCM1pmSk1RSjdPa3FzZDJ3ZUMyR0hrdHhJNlE4YnBWc3VuNjRNTmRqWGZSdmVrMkNfLUdIZ2MwRDNOc1lIVWx0dS1EUUdDdlp1dnpLZWp4dngxVk5lRlFBOVJxcTBGRkExaHlTMm1D0gHiAUFVX3lxTE51aVpjaVlNckp2aUVveFhDRVhKMk1YQmdhMjFjekRmdjBoZ2trOWJMSm9MY3p1QVYxX1BIZ1ctb25uZkFNREcwUUk4aS1mYl84QldKUFRsWEJ3Q2tZa3BQcXU3WUl3LVkwdENFNmlNaVd5WGFKcldrVGJfODZkemtwc2Q2YUd5T2dZdUd6QXBpcGVyLXgtQzlXVnp5M2l0ZVNGbUhUcUFnbEFPSWJ1RC01OUg5d2pfZ0kwRUg1cE5IajlwTDV2SGpyLWdUeUJCNnBXbjNOQlFZbzJybEVvWHhlM0E?oc=5",
+     "s": "Business Standard"
+    },
+    {
+     "t": "Funding Wrap: Hocco, Traya, Bergner India raise big money",
+     "l": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUVE1eVlXakhBQzJjREstNW92eHRIcVlTaS1PZVEySXJ2U29KT1p1Q1kyT3I0N2dycU9kMUJOSjVoYjdxUnlaLUFsRTFGWDFRUFRvMEc4ZTFndWZ4MGc4Sjc3NUItcDVSb1FobmFaNF8yaFhDRm1Xb1NZRW8tVE4wWXRWbUYyWWpGNjY4bW1JeWliTmpCREQwc21Yem5XSnA5bGo4dFNlTXZLUXhFNmFQQ3FPaThDZmR3NEhnODJUbm40bFAwWWfSAcsBQVVfeXFMUGJEYmdhR3Z0U1BLX2JZTHRrTy1mWlhYQmlIRUxZVXlydDVDanJNSWpmYmtvLU1NNVFlaDJXWDJEV0NFWkJpdi1nX1lVcl9oZGUtMWxhc04tTE9qTWQ5b3BUeThxTXQ2NU02TVNabFo3RERxalNDX01BQzlVY0VrSnRzM3lHUE96M1B4cmdpZEFJcWJhLTU4ZTl3czA4b0VyMHMwbHJVUlVQaElNcnhTY0Foa0JRdUhsODg5NnJmWlJ5SUFURUVuMEF2SEk?oc=5",
+     "s": "ET Entrepreneur"
+    }
+   ],
+   "tolly": [
+    {
+     "t": "Tollywood (Telugu) Box Office Collection & Verdicts 2026",
+     "l": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONGNmNVdHRi0tcGNaSUJCNVN3Znl2YlVESEpITDI4YmllamE2QkpOdDhsanBiWC13dmJKdFYzWVVuazR1c0pGUDJpRmJLZUlfdnlmWW5ENGpFOWd5bl91X3ZOOUFjZ3FRSlhmTkwzN1VieU5acUU3OElOeFFab2xtcFFpZzRrTld2Snk2ZnBsZ21xbE4ySGZKcQ?oc=5",
+     "s": "Koimoi"
+    },
+    {
+     "t": "Nostalgia Reloaded: The Return of Tollywood’s Once-Popular Heroes",
+     "l": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbU9OUEZEYkNLaURpcE5jSk1mbUN2RGN5a0J6bFdsU2Q0UzFjNThhQkxiTUtHSEhsbFlIb2tDZE92S0tQNTBSTnVQUml5aVJ0MGc4anR1OGE3cXJjdGhsMmtCWVpndGhuM1V4akFEMlQ1QnY5QXVnVlZOd2M0dk9VSmF4NFhkV210OWhVQUpTWFBCZ25Y?oc=5",
+     "s": "Telugu360"
+    },
+    {
+     "t": "2027 will be better for Tollywood: Federation's new president Tanmoy Chakraborty",
+     "l": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYUM5LTV1NGxvcnl6NG9tbktOVVhUZDZQaXA2V05HdnVwcWZlUHBRdjl6dHctbHQwYUFvbF9xdmNINGtBNVphbDBoSng3aFJ0RlBHWDdhaUdDU21tSTFQZXlrcDU5V1BSejVERUs0aW14NlAxZXc1U2VEeElXMWxyRHVQdkg3UDhDSkt2RFVGVmdoUzJXQWEyWktCV05KYjFPcDV2clRYQWpQZWVFSGozVDRZUzBwdWhRSmlSdk5KUmYxSV9fT25BZ9IBzgFBVV95cUxNSlFSbDVzZ3NHN0c3S00zbEpRWi10TVVTN3A5aHROTXFUT3FWSXRreDktZHF0UmU0XzZfVmM4bDVONXFPYXVfS1JmWFRJTE4yaUdpZDJGTVVEYWVLSDZKRGxyX1BzeVhVYkNITVZ3VmpxcUdxQ3JzX1AyaDhmVW85bzZ1dDQ3S2xXX1pqYWFzc285YVZBeHVYeDRDTzh6US1TYjZkYnh4RG1qTmIzTV9RaWNmRUlTRURlNkJZTXZKS2VpWHJqcUlVUFdRc1hYUQ?oc=5",
+     "s": "MillenniumPost"
+    }
+   ],
+   "bolly": [
+    {
+     "t": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
+     "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWMtcVpGTEV3UkREdGpYX1JGQ09sUF9JNUUxQk9xcTBEOEdBN014ellmRjdaVWxzZy1XMEdGOHM0UTBnbWFuaUpmeC1NU251bDFfUGQtellydVdLcGQ3ZVNmMDRlV1pncjU3cmdkbGxsWTdSX3V6eE9Cc3dtRllDX2JCeGFSenZhQ0ZRT1BpTjAwN1NiRkVr?oc=5",
+     "s": "The Guardian"
+    },
+    {
+     "t": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
+     "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZXzJudGgzcEhYZVBkcGJwd3o3a1M5c1FhNlROdjBwbkNBNGJ5WV8xY2duUXZGY2x4WmhyX3hpbVI3bG5veHZGTGs3X01oVG01ZmNQMFptX25EWTEtYmQ0RHk3cjBtQTRTakE?oc=5",
+     "s": "Variety"
+    },
+    {
+     "t": "Anil Kapoor’s Mr India makes you question how mainstream Bollywood has lost its soul",
+     "l": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeVRiUW1VWUJuUHR4OGdHdGQ5b0Q2ZkVJTl9JdHVaTTR6ZE9JYno5ZHgtTzFPX3ZqYXJJRFFxMEl4OEFVSTlBZW9RSkg1N3l6TEc2ZElBOTJ2NXNacjl6ZDdoWnNiQ1RNYkdscDJ6VmxFMG5BSGFqTjJEQ3BJQkFBVXdPcFJ4N2NHcFBUOHN1djBsTmx4LTc2dmVrY1VjNzU5YkdxNDE2ODUyWEpKVVRvZmt1SUpKaEtlMG5mY1NjWHBqcDFGRHRYV2tnRmhGRmF4cTU2RjQtQnoyeWU1OXRDa2tNRGNrQdIB7AFBVV95cUxNemJGR3RUN3RIVUhreWZQelFkaFh1bzhDMDNpRlpyRFJheVBCemNWXzhrS2hCOEhuUGtXNjNyazBYVDNGUVFxbTRzZ2pxQVRHM2hseUh3b3lkbE53TDAtdHVzOFBhaE9YRUtlQ3NsdHE4cS04ZE1iWXdtY2lTNHhyczFiSkF2VklTOEdZdjM5U201QXF6dWNuUXhxdVpQTjIxclM3ZlR2a2loWFE5VG5yeThCalVmQ1A4alhlLUhQQ1o0M19ieGxhNlMwZEVkYlVMb2lvMjh4R1dPemIyaGVGTVRtNTMwcjV0YWVHeQ?oc=5",
+     "s": "The Indian Express"
+    }
+   ],
+   "kolly": [
+    {
+     "t": "Kollywood (Tamil) Box Office Collection & Verdicts 2026",
+     "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSWgyLVFQcW9nbnYzUzBTSnB6d2JFajFTN094TEtLLVVFX2V6RENMVjVqV3ZiVm03aGgtUHpTb2JpekNJSXBuZnlMdzZkMUp2cG5vVWV6OVJnN1JZZW5RYUJaMjVFSXpQc1RiQTNUTzBmWG0yS0ppMHV0UnpIb3l0VVNuM1NUTnpLZTZsbDFFT2o1SHYyRDNV?oc=5",
+     "s": "Koimoi"
+    },
+    {
+     "t": "Clint Eastwood passes away: Kollywood stars Karthi, Vikram Prabhu, Karthik Subbaraj, and others pay tribu",
+     "l": "https://news.google.com/rss/articles/CBMivgJBVV95cUxORU9jNVRBekdEMlRpamhFZEZSeWhQcU5PRlNER1hEcnNkc3NQTDhRaEFSVGxzWV8tTGttUjNURUJTeGZxcjVhQzJDRVdJaV9HQmU1N1ZrRHJYbTFaYUtsYXh2U1RpYTlPd3F2X1JkbUp5VjB1RnZLbTgzVUdSY0gwc2Y2NU5IVGVvYU5PZkFuWnVfN3ZMQWFjYW45eFA4TkVHWnBiUFU0SEZnR3Zoa3lyOVk2UHhWMkdlNWVZT1RqMkxTVHlYUlNXSzdKdkFkSHppTWFIRG1FdEhSUURpMVhFZXlRR3ZuZHJXamtySVJ0NWhWMXd6dzhpMXV6TUEzZE9CWnVTTjR5bElubTgwS1Y2NjRhQWZibm5VdWlwbjY2NmpsS3RVVHUzNXRLQkl4YVFFZmVocy1TQzd1VUZwQlHSAcMCQVVfeXFMTVVvWmN1akJUaFRnVk0tdjVkQ1RUbEctUk1zbU4tclA2bWZkZ2M0QVdTME14M2pHUVNCNkttYzdLLWs1QkZnb0Y4TFFaU1JyQUxkMWFLVmphczRRSlc2RFNUTnlZcGV4RlRjSnd4NnZmWEFaVEdiWFVPbTVVYVVBNUtoX09SMDhqNHZtWklaMlhvS1FtV0NHYzEyNUxtNU9aRlEwdGhUemZ6djZaMjdtLTVxc0dGWm82eWJ4ZTJIalZrQmJpM1dGQWV2TzYtN3lyX195Yllta3R2YnhZVnBSa1k1YjJoUTJQZ1VsUGZPQnU2Qldqczh2bU1DU2duWkg5M3lIN2JNZTdpYTNIZWRrQTlGQmFoR0ZWLW0tOTBhdW1JX3VQRkRyZzFLMTE0UTZxem5ydVczSEc4V2lHX3BtbnBkODA?oc=5",
+     "s": "The Times of India"
+    },
+    {
+     "t": "Thagappan Movie Review: Jiiva’s emotional performance anchors this family drama",
+     "l": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aZjhvd0RQNVk0djRFWWhvOV9PcUxUU2p6MG1ZelQxVGFWMkZybF8yWldiV1NsX3pTN0dyMjlJNkpNN2Vqc0FqdWV1QnhEdGpEYWpKZFpDSDFIaVh0Q1VrM2JjYw?oc=5",
+     "s": "Only Kollywood"
+    }
+   ],
+   "molly": [
+    {
+     "t": "Mollywood (Malayalam) Box Office Collection & Verdicts 2026",
+     "l": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZFpwZHllWVFqdUVLMVl2anY4a2ZlS1dRS3BBQUJCakpiNDhFbklJeWFUVDhEaWstSXU4d3NsVTFvWllKVjhQWjdCNzBMVHVPMnNDRVJabzlSb3IzT1c1RFZOQ3FIVy10MHlrQnNpaXBkN19jSHJtZkFuODNwWVpkR0NzazE5d1RKRmxwLURBRkp5RWdtMjAtX1FieVY?oc=5",
+     "s": "Koimoi"
+    },
+    {
+     "t": "Athimanoharam Becomes 4th-Biggest Malayalam Opening Ever at ₹9.25 Cr",
+     "l": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVjludXUzWUx5UFlfT0g3Z1daWWdnMXhXU0JxRTZuempRN3NqcDJBZko4TkNFNzRxakZRakVfR0VBeXNsTnRDR29GdVdfMGRIcXZOVUw3S2dnT1k0bEVvaEdmeTFpM0JEYU9hVWtqbTVMRDlJN05CSTUtT0hpSTIwR3p0dHFJeEM1NDN2TXRBU1IwcG8?oc=5",
+     "s": "Sacnilk"
+    },
+    {
+     "t": "Abhinav Sundar Nayak breaks silence on 'Mollywood Times' conspiracy theories; 'I hesitate to even upload",
+     "l": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNOXl6b21MZjRYWVB2WWEySHBOWDRnOGRySThBYjJLZ1BTVVAwaURGTGdwNnRLc3dmMU9aSERlZHg0Tm5BT3BSSVR5VmpzdU9wdm5vZXdROWZHOXh1T1Jhcl91NlhkUXFFVFhNVlVHbVJ4SEF6TXF6c0lmdnkyc2Noa0czYUVwVHFhQ1pUV1FhdVNLM1QzQzFHMDBtZzVtM2JLMUx4OHNIalk3ZFo4Vl9jNWtVMkwxRFF6bTh1MWxvYXlzVUJBUEdxUm5HWkllX3lwTTdtNzN2Y2RiYnN3TUhJTU5pbzBKNWFUYXU5eUY1bEZRd1BZcl9rNVVLRk9JUHlEMmhRN25MRjZBX1FMYnl1NGlrVUFDcHdYRjlCWlpDd0k4SzBrbmZrQXIwRXFndWVGdTU2NUJ3MzNjVV9LMWVlNElR0gHHAkFVX3lxTE1BMFJkOG1vVkhqYU9VaEpTZ1J6SUhHdGJCV3l6YjNPVFZnOThMQXQ1SGVFNFhVSlFnZk1BVmxZX3d2bk9CZkd4UVdFSWFfS2RmMjB0WGVFMnU1OW1IZVZVRTdKdXcwdmZpLXpxX3J0MGNoZndEQmpyN3lWWjlSSE5qRWs5b2c3UnNOazJZOU9FZW40V2txVmlVM1o3YVEwUEFnVFROdDBHajRwaHU5dlZqck1LNzhXc0JSa2pGWEQzcGlnZlZ3ZVVuOTlwOHpFOTNmelREbzhZTjktYUE1eGpZZzVMNFk5S0tpM3ZFMms5TmlKc3pJTDlGMFIzTlpMZHpOUTlfS2Z6cTRqeTB5cHVwQ3AwbFZacERzRWlmeVRqcGhtelV3OUpUZUE2Qm1HellYWFFqMlZNLXNXR29jbWJ2RTByRXBFZw?oc=5",
+     "s": "The Times of India"
+    }
+   ],
+   "ott": [
+    {
+     "t": "Friday OTT Releases This Week (December 25, 2026): 6 New Movies And Shows On JioHotstar, Netflix To SonyLIV",
+     "l": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMWRPN2k5aDFBbFhZUE1sRUNFR0ZHRXd0T2MzZFg1RFZIN0k5Z1R5M1luQkdJUGEzQTQwcDJGcndPYnRudDRFMXhzMkRlaGtOSzBlc1dMLXhRekJ4UzJ0WlktZmJETUhjNU5sV3BJNWdHN0x3VnlUZHVJb2FhdWE2U19xMnJxeWpLLU1yaWs3TGphODlUbEotVEV2SjBYMjdvVy1wYUo3SXF6TV9HZDFqOHVKN2M5Tk5QcmFWT1ZUNUp6SjJIQUxkR0lkZVhHbDFLeW9zWC1PRjAtUGJhVHR1NXdyQzg2dkNRSzlLMWcwdmdYc1I40gGCAkFVX3lxTE5iSnFmMW5hcm1sX0k2cVNKMTZSbnlMel95cnZtaEx2OFhLcjVOU0FuQjI4UF9CbV9hN05vWFNmWjk2ekxBTUJRS2pDVGNDdjdCdGxWaXBiREQ0Szc3QklHakh3Mms0NFBQNFh5SDlMNUd5NkRFcWNpcnRvYkozNGVuSmRaanJicnVXM2JxNF9PaUNjQ3g3cEZqX3NPVVRlNUVVTElZWkZuQW16aDdOM05GZXFDaFFBQ2t2M0tCZl9oWjEyOUtNYUtpb0N1eURSZ2VYOXFEdk1YY21pWmZVeldBRlRwUkJuYlpIS3d1bGhvNTFiMjc1TlZDRTFnWkk0X0M4QQ?oc=5",
+     "s": "Esquire India"
+    },
+    {
+     "t": "Friday OTT Releases: Movies, web series, shows arriving on Netflix, Prime Video and more",
+     "l": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWENBQ3VfLXBwUG1jRFMxVkxXRFVRUVNDdFBvS0F3a1JiT2dGcWMxNmd0ZEItMlpPUEJhNjlRa2JqRjRHWk9LNDZZSlRPT3VvWE5iN3FweURZbmNXQWR2WmpqclVyc2h3d3c0STlmM202Q3pCUDNaaDlkckx4V0dFdHE3a0t4SUNRbjhUMGl2UDhCdWc5X1N0RUNuZEFXbExhS0owNFk3ZV9FMkQ2LVlLR2lSUTlOLWk2ZXhXZG1JbHcyNnVqZ3g1X3dwV3BhZXVlZzRrdDJtOFNONWNoeHZpZi0wQdIB6AFBVV95cUxOV0FTOHF0RHd6OHhEd2xLVkpPSEJmeC12dTU0SF9makdGMlFKYjJ2bW1ZNC04aW16dlJXZWVEd0l6UXdLYU8zeWtwbEUwN2RwNWlLdGJoMDNEaUdVWUdNWVZ2S0w4eW1XREN3Z0NhamdybV9TNy1wQTlIMTNGV1RKRS1Mamt2Zi1kckR1RlZmVlR3MHRuZDczVkJRUWJjSXRxVEQwbWVSVDh6WFRVbDl3ckpwbVRHOXlPbzRsRm10N0k4U3M5OVVhd3JRcVlrdnZHRmZFYlVmSnNpZ3dqS0MzdEtkdlhaU0xh?oc=5",
+     "s": "Moneycontrol.com"
+    },
+    {
+     "t": "Christmas 2026: New Movies And Shows To Watch On OTT Platforms This Friday (December 25)",
+     "l": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVEVpbElVNG1UMnRBV1o1a3ZqZUNpOUNPbmpnMHlFTl9QZ29IWUpvNHNjRjFVbmR1dXVuRVc4M3pUQmFZVDZBNjR0ZGpIa3V4bWJ1MjF6eWlocUNITkxDMWJBdlNHSHQzSGp2ZnNpdG5ERHhIZnYwbWtTSzZwY3BJcUFCaHZTU1NReXd4dTFNRlBCYVNtRWpkWC1aYXFpWExaZ2M0c0hJYWQ0WUl4Y0IycXBobWl6Mk40dnNUcDlOR1E1WGNqRS1xVGQtVnFHNlhnSldYamt30gHWAUFVX3lxTE5URWlsSVU0bVQydEFXWjVrdmplQ2k5Q09uamcweUVOX1Bnb0hZSm80c2NGMVVuZHV1dW5FVzgzelRCYVlUNkE2NHRkakhrdXhtYnUyMXp5aWhxQ0hOTEMxYkF2U0dIdDNIanZmc2l0bkREeEhmdjBta1NLNnBjcElxQUJodlNTU1F5d3h1MU1GUEJhU21FamRYLVphcWlYTFpnYzRzSElhZDRZSXhjQjJxcGhtaXoyTjR2c1RwOU5HUTVYY2pFLXFUZC1WcUc2WGdKV1hqa3c?oc=5",
+     "s": "Pratidin Time"
+    }
+   ],
+   "box": [
+    {
+     "t": "Avengers: Doomsday Box Office Collection Day 9",
+     "l": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYTlGcXVEM3B3SnQxc0VHM0dhalotX3JWcjE5ZTdWaGFmRDkxNWQwQjFKNHZyeUFaeFNxWnlPdkJOWnJNWTJxTlR6SnlEMDF1aWh2bU1rUVhudWttczgzZmcwMnA3RzBHNVduNUFOY3I1d0EzMXZtRnYwMWx3SzUyd0t5R190WllCUkdhbw?oc=5",
+     "s": "Sacnilk"
+    },
+    {
+     "t": "‘Avengers: Doomsday’ and ‘Dune: Part Three’ Push India’s Record Box Office Year Even Higher as Multiplex Execs Bet on Hollywood Growth: ‘The Fandom for Franchises Has Gone to Another Level’",
+     "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa0ZHLTYwZTM2M0NUSkJtZ1lUZWhseWh3T1Rnc3JwbV9Ha0JjN1lQNUxhX2ktRllEYXVrRmV4V1Z2OTF3Z1RNTHZqZ1p4UEt3VUdwVW1PYzB2MnZHQ0UweDBRekRTaDlYYTRsTkpyZUV0bllrQUVhbGxsOUFCb2k2WjJPb3J4R2luaGJ4cWZadU80WDZfb3dEM1VKeHVxdENwMWNWVTZPdG5Mdw?oc=5",
+     "s": "Variety"
+    },
+    {
+     "t": "King box office collection day 1 till now: Shah Rukh Khan sets cash registers ringing, crosses ₹33.75 crore in India",
+     "l": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTDhCT1JTRXBwR2NUME5qbE5CSWQ3N0dQSkhaejhQSDE5UEdPaDlRMnZPM3laejBhSlhoUFNMMmRjWU9UZUtET29aeGduc3VDTk5JMld0aWZqWVJrLUJQZ0F4SngzREpyR2FKZi10Z2doRFUtUWdENjg5WEJYWUFRSkZLUl80QV85MkJ4V3VGaTRoVHczS3dNM2piMU9maWJVXzFRWTF4VEpUWmNKRTlRRDI3Ri1XU1R0LXcxVVpKVWU3ZUtlMC1aTWhRd21jZ01VY2dFbzlDazZCTENiU2hxVndaVW1SbTJ1SFJjMEowUjBPS2NYOHhkWmt4MXBIaHZpVXfSAYcCQVVfeXFMT0ZNUHlyZkhzUGNuWW9MRTBlS3IwcF9NaUwzWk5rZVEySS01TFdUd2NwLVloMmpha0tmclZzb2NCa3ZlRHR1cFZBdEx5NS0zZ0g1WWdOSGFlOXhwWGNXMVFpSmNVZFJiUVpfakotcGEtYkc2R3JPbTNEY0JRNjB6Nk9WaVJQX2IxWl9FZWZlUGVPX1ZmbEpMZXVSU1JBdnpqTE1hTVVwQzhiMDFGWU5GeEo2TlZDV1BoV2xrUk5RaWVVQ0JXbmpHcHNUQW9tLTRobUF1NGgyeXNEenJ1VGNjbS0yS09NMnV4QVBNVlJSeldlZ0JMVUNaUDFXaFhwR05nRVJoeW1wSUE?oc=5",
+     "s": "Livemint"
+    }
+   ],
+   "istart": [
+    {
+     "t": "After Skyroot’s big year, Indian space startups to watch out for in 2027",
+     "l": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTkQtaUlvdFdPN3JqV1dWR3d5Ry1QcGhQSlhxZFRiOEVCZE5jTDJMbEc0QVU5OWpIVlBfUmVaSGtTRVZ3Njg0M1Zzc0UwVEpUNW1FOGdJUnU5Mm4takV2SVBsQ3R2cG91ODFBWmdhZ0hDWFJJaUw4amZFTGNIaXdhR1N4Z0kxT1dlVFZxQlNIbTNKYmI2T01yNWZ3NmRIbHAwSks1X2U0ZUZfcDjSAbABQVVfeXFMT09hWUdteWx3cExlNUpVQTZ5Q1pFamVRR0g1dUVNWlpsU3pQNXNuNWZndVdKVzljVlI4eDhna1JBZ3BFOFZObmp2SFFqQ09vdjBZczVRTVFIamFoVGNmbmpBMl9udHh1V1VHOVJ3Q2pLZ1U1R3UyaU1HQ1hQOG5weUV3TXBzUUxJVXQwU0hBQTFTSEs3Zy05cHhYeFA1MzhqUmhsaGxWbFUtb29PODRjZzc?oc=5",
+     "s": "ThePrint"
+    },
+    {
+     "t": "IIT Guwahati, NABARD launch ~$296K fund for Northeast India startups",
+     "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd1VTd3lFM0tvUzhKbTd4eFJFQzJKZ3lucHlPSFljbm9tM1gwcG1IeDl1MFI1RVMwQ0JrdDBpQ3lBN2FKZ3ZYVnhCUkJadEhMSFV1aWJ4UFkwUlU3dlBYV1hWM1JzdFdxaDRWYmFBb1hiY09EMExEZXhicWgxUW12Q1BtRVRvV08xb1pJcXJ2OWc4WFlwcVhuSDlKQ3p2SnF2?oc=5",
+     "s": "Dealroom"
+    },
+    {
+     "t": "AIIA-ICANN partners with Kerala Startup Mission to promote Ayurveda startups",
+     "l": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVGRfR24xS2otM2F4UDBDRFdSS2dudkY1NmRnc19tSlZ2WjBkUDViYmtHYi1rU0pfb2MtZzk3WGVoWGFqbkxaUWpzNkVSLWNVa0pSdFN0ZEhhTnZVMGF4VDd1eVA2TmNfeG1VTF8yZmJfQThEaWhEUVBNakt0Y01Fdl9iVjNaQzFkUEpRbDY0NWJIbVBQZlJwRFJiaHRodlZwRkVYdjlzamEwaG5peFRudmt3THFTeG4zN2FSeXgzcTZJYkxjY2lN?oc=5",
+     "s": "BioSpectrum India"
+    }
+   ],
+   "govjobs": [
+    {
+     "t": "Government Exams After 12th Science: Eligibility, Exams and Career Options",
+     "l": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMzMwcExNWkxkUTRMLUVtM3NxRUV6a21wOGYxMEc1d1g4YnJHWjZGQ1VJWHF6NkRseHo2WGRsZzB1b05JX09OY2VSb1RWREU4N1FhN19hSHM0cTBVTTN1TFRocVk5aDRSRkowV3JXYW00Ykt2ZkFTR25UTHZpczNOY1hEd3RCNmNubTdoQ2xBcEdoVmFSckx1dnlpcmRZdFQ1MFh4Mw?oc=5",
+     "s": "Shiksha.com"
+    },
+    {
+     "t": "SEBI Grade A Notification 2026 Out for 184 Posts, Check Application Date and Eligibility",
+     "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIQXE2RUVuM1FPWUp0c3pBSXZ5MVFubjRTel93SDJrVllZT3dHM1Q5aWRXcGNJYlJCM3FfZW43TXNqck81N3V2TXNsNU40b0N3WGV6SFVaY2lUUDA?oc=5",
+     "s": "Adda247"
+    },
+    {
+     "t": "CDB Exam Date 2026, Official Schedule Soon For 35 Coconut Development Board Vacancies",
+     "l": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nZ1F5NDRQLUtxNGxIVjJtT1hZQU5rbUJqenR3clh6RmdRTktiUmpkTU9iVkZfWTNicHA2Um5FUkJHQVNTTmR4WVd4aUo4X2JZTUtVeUlaRWc0U1M4ZkREbnV1V01hUU5PRWpRaXhjampNXzlsLXViS1BXUDFjYzg?oc=5",
+     "s": "Career Power"
+    }
+   ],
+   "itjobs": [
+    {
+     "t": "AI poses job risks for junior IT engineers, customer support staff: Govt",
+     "l": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWjA2OHFYZHRaZm90SFo3dTBKTzlRMXFSNzVPeUVGdl93X19iM3pJa04yOXVKNlNxYUtLa0c2REp0TUtlelZ3VE8wMU5GMmdyakdZdVNpek9BalZOTTdFNDFCWEs3dHIyZGItUkVHWjBHYTZhU3AwRHVwV21YU2l0WDh5NTFiTTBKa1hNVnJRTkhERGdfWXdRalR3MEFwUkl6bG1SUzdpZnB5RzVXaFh6X25hMDFmZFhzTVExTmhwdTVUUDdTOEZJem1KU2ozUUg5em9FRmxvWVBSQ1pZZUtfdjRBMTJ2WVpUQlNF0gHwAUFVX3lxTE1Wc0sxMENjZk4yTHoybWVueEl5TzQzSmNOWVRrMGZ1QlhEaUVPUW9oZ1NDcC1GNFNfMGI4SXQwTUItalF0NklnX21oOGhucXJtZnZ5eUhIMUZ3T2lSYlYydXk4OWszU3U2cHpUcmtHdWtZRW0wR0JwdmM5akt2N1o1WTFORnlCV3BXbEZtM3BrRzVfb05NV0pLMmNSWFhRbXBwelhWRVl3bjE3WXhDMmxJMk9wc0xLb2lXaTF2enVCTlJqcWtRVVFZYl8zQTR0SmZSWWZuQXl2Y29oY0kxVFp6U25QY2dtV054cHlkbzlEeg?oc=5",
+     "s": "ETHRWorld"
+    },
+    {
+     "t": "The climb out of poverty starts with a first job. What if AI takes it?",
+     "l": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWnlURUlDem9CZXVpNWRXdDlmSVBNZDdBai1JYkM1QVJMR1ZOZDlEMFdtb011eTBTbFBBVE44X0pZTWYzTDkydlh4bkNyVkxXZk5raWY5cGtueExnNTVsVGxjSnE2LTZwaW04U1NGdldQTmRfblZVRDRzaWFHNTBXZ1U3OGFYZWpLNVBab0hXRGxWTV9EZU1jX1h2c1FJNnd5aDhJTTV2Ukd6ZkNqZndmZEhzekVGcTctY2tPVWRWczYzakxESF81RVp6TUdfRUt0a2dB0gHaAUFVX3lxTE9Qc0VDb0xJWE5NeER2MWhDdVlDeG1XdUZ5ZVdHTEpyanJsYXRISjRmUWppZm5yd3l4WS1kX3ZwWENvcnRHZThHQ1RXYlpJRUR3WVktaXFqaDd3ZHNqV19tZ0xiTzhiWHh3cF9UbXdSakNERlNIMmEzZVQ1ekIyeWtXWFJxNk9Xbm9SUnVmcm40RFJWZ21fcm1rem9XNVJqeVQ4WXlqYTRUeDI1ZFlIa1hHM0FEWGpKa1BNYzlDNTNZVnY5R3hqQzh6MHVvQ3F3UE5uTmluV1hRTmZ3?oc=5",
+     "s": "The Financial Express"
+    },
+    {
+     "t": "The first-job crisis is bigger than layoffs: Why young grads are losing out today",
+     "l": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeVdEME9PZXlQME9uZ21GMlBBeUFOUG1DUjBXMFNtclZfQXNHQnVfaFhDTnJma0hxZWt1akVQSkM3QTFoNE5ZYTFNTno2TlZFcG9QaVdSNHdOdURrOTdxYVRxNmg2bXE2UHdaNXJsT3dxUm9hdFFXbmI4YmJZNWZZdGJCX0xkNHp5bDFGRGlrSUZEcUx3cURpR3NaYnB4TGVFX2NRcEVVekI3MWRlY1Y4TmdYR19MMTI2ZWllS09JTXVfM016c0xuREZUbG1EYWF2Mkp1WklyQWwwQlJoemtkQ0RVVWl5a2pp0gHuAUFVX3lxTE9PalFza2lua040VURDb0tDMm1jTEh3MFlEMDJsYVZYc2d2N3hkVjgtSTk2dThnd0JpZy1tOGtoZDdUZFFWVTRDbUVKSEtkUk1sQU5ueDlXM3Q1SEw3dHV4cUYtWk9xejktRkRLc2cwNDFuaWtTUy1rQ3FtVzBTdGU5dE83X1JRTHZ0WDVoU081TlNOaXdEZk1EelZWWHpsYnliY1NEd2JyUGI2cklOaGZPS2Vyc2JwMXJnSVNlY3doV3EzTUxrU1pyUVBxakQwS2VpOEI3R1hZcWVkbW1KNU94Z1ByWmo4Zl9FUTFsTGc?oc=5",
+     "s": "India Today"
+    }
+   ],
+   "ai": [
+    {
+     "t": "India moots guardrails for AI, puts human safety at the core",
+     "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVXJFYUZ1YWd1QUcxemM0bFQ3d1I2UDdGd3dvMldaaXVXQXBtNzd5M1lERjdpMEFTa3hqdG9sbWMwZ19qQnpjQmxHdHNHRW1EY0ptYmZQanV5bUFQRkFHdjV4dmJvQ3M1dE5yT2Q0UVY4eEJ6NFNlMm5JYzN2b2p3emRJd3ZVV1FkekpHQkZMNERwUk5yMXJUTFUzc3ViWEFHYlE5YTJzNUhkbC1CSVZVTGE2V0HSAboBQVVfeXFMT1gwZVV2aW8xMWtJdmJrWXBCNFlLM2JkUzh0cU1JT3Y5X2o5NjdENV9QTndRNmNVWkU2anV5b0FoNGM0VDZ2anRRUGxQSUFDcEpXVlhIQWxOUTVpMEZNWG1BNFBKcUZLc2xLdWpfdE5kSzRTcTEyc1pkbVNNbXM4RFg1RlV2dzdlUU5nMGlWMFJMNWtmYi1HRW04aWltTVpTNEszNEhJQXdCM2JzcW1OdkpQRW1pUmFJSDh3?oc=5",
+     "s": "Livemint"
+    },
+    {
+     "t": "Indian enterprises ramp up AI adoption, but only 13% achieve advanced maturity: PwC",
+     "l": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaUdZcEMwOHZtWno1MlF1cVpjTTU5eE9peFNjSklHMmlOeTVudkNaWEZaYXlCQldNeEpEem9zd1A4QzJtbHZhbmVXVmJ4WG4tdWxQUG12aG9XQnJUYjA4dGRaSC04d1RhRDZ6Mkt3RWVPVFB5NkFKbC1ycTNYQUpVRHJwMm4zMlVYNlhQV0Q4cENfaXFoR3F3NzRPa3pmbWJFUlRXNG55aG82aHZJcnJpZ3RTeUIzbUZWeUFlV1JybzJPQVVzQUMzaWthaUpocTZMZGNDTWhBdXU5UlJ5OGEzUzZMM3ZBcy1xeXfSAe8BQVVfeXFMT0ozbFlOWFFlVHVKemdqZTB6V09PcDNxa29qR2dLVVR3enRDWkhQQ3JWRzFPUWxQZ2dud3Z1c05tcHlUcFpRSUpiMVlpTGNOWEFvelVVSlgwblRiaF94NGhwbFA5NjF2ZUZMSW5FaU9aZF83VzN0aWhoV0JkWWZMd2s0MWJKcVZQTk54Yk1pOXVmS0hMQmI3WXA2TDdZODdOd195RmxQZGxzWGFDQjkxbUdoV3FDZzhzTVhhSDlWLTcwQVdwSWdjSS1DX2ZkaldvdjQzNnJFaTZ5S09EUHJtMDEta195OVFuNVhmNTMyR1U?oc=5",
+     "s": "ET Enterprise AI"
+    },
+    {
+     "t": "India Asks If AI Models Need Pre-Release Tests",
+     "l": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM3ZJMGQySFhzaVo2eHhZd21UN2Y4d09jdmw1TkJRaU5ubHF5VUNlYnFJbmNMbkFDelhFM25jN1VJVkw2SEZqdW5xSjBxeWVyTlVuaEJfWEpIQXB1VnpGNkJmRUExN3FHX1FPV2pVOFpjSFBHcm1rb3Zld0tRbEN3eG40Zw?oc=5",
+     "s": "CASRAI"
+    }
+   ],
+   "wx": [
+    {
+     "t": "Hyderabad: 18°C now, high 28° / low 18°, rain chance 0%",
+     "l": "",
+     "s": "Open-Meteo"
+    }
+   ],
+   "monsoon": [
+    {
+     "t": "IMD forecasts below normal monsoon in 2026, rainfall to be 95",
+     "l": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeHloMGRKaVV0TnRFaFdRaUhibzUzRGtoZXI1ZDBMYXZnZWVuU3k4dGJBaENfN0g1eVlNREhSUFBoXzRhOWlvRzI3WHFONnd4R3NJM2dOYmFSUGd0bURuRDBsc1huWFVvWDBVbWFjTUVLdjBQMkpyYnh5R2EwdVdPdTA1OThLcG05RFFIVWFlU1VWVVBremZwWUttSWV3VjdYSnVrdUZR?oc=5",
+     "s": "DD News"
+    },
+    {
+     "t": "Rain likely to return to Delhi from Sept 26; IMD issues alerts across India",
+     "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVpmaWVhd3dqQXRZTVFvN1Ffbzh0cGdBS1h4V1A2aGdxdTNReVk1anFBQnlua2JGR25QY1NmSGFKV3piYS05ZXd5NDNCZmRTZXJNd2dBeHFtR1EwTlNKQmpMdnFaMUFwUVRwUFVxMHNLS1Rqd0g3RFoxUm1KOGhVZ18wX21NTzI4S0NGSDNHby1TeDZZTTVIZTdSb1hQZWdRdnc?oc=5",
+     "s": "DD News"
+    },
+    {
+     "t": "AI-enabled Systems introduced by IMD to provide Hyper-Local Weather forecasts: Dr Jitendra Singh",
+     "l": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON0N3bmVpTHFaNFdzZExLQm8taW9YYUVWVUIzTm5LLXNXX2xZa1hBZVhYQVBRdXJnU18xTWZaTHc2WHVZMWdMTWo3TFo4bXRKTk80VFpJVS02cU5WQ2E0QS1wTjlUV0dTeDVrZHN4RDlYYlBDc1dTSWJleXdjemxaSGVUeG8?oc=5",
+     "s": "Press Information Bureau"
+    }
+   ],
+   "fest": [
+    {
+     "t": "Panchang today: India timings guide daily plans; Rahu Kaal varies by city",
+     "l": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2dbae3f8604641bf3ccd701fd416c5&url=https%3a%2f%2fwww.msn.com%2fen-in%2fmoney%2fgeneral%2fpanchang-today-india-timings-guide-daily-plans-rahu-kaal-varies-by-city%2far-AA2ki38G&c=6617748608032918226&mkt=en-in",
+     "s": "The Times of India on MSN"
+    },
+    {
+     "t": "How to Read a Hindu Panchang: Tithi, Nakshatra and Why the City Matters",
+     "l": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2dbae3f8604641bf3ccd701fd416c5&url=https%3a%2f%2fhindupost.in%2fsociety-culture%2fread-a-hindu-panchang-tithi-nakshatra-guide%2f&c=6622056295620741664&mkt=en-in",
+     "s": "HinduPost"
+    },
+    {
+     "t": "December 2026 Calendar: Complete list of Hindu festivals and Fasting days",
+     "l": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2dbae3f8604641bf3ccd701fd416c5&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fdecember-2026-calendar-complete-list-of-hindu-festivals-and-fasting-days%2far-AA2iBABP&c=13106766301249685483&mkt=en-in",
+     "s": "India.com on MSN"
+    }
+   ],
+   "train": [
+    {
+     "t": "Railways approve weekly train service between Nepal and India for convenience of pilgrims & tourists",
+     "l": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ05DakhVZkUycnRkQXRMdTlYWUZMQUR4VDFKNzBwR1paa0lVaG56U1BNSzBZams3cXRSeU9nbmw0dERPMV8tU01CQ01BV2NZS1V5U1JoWFRuSnBYX2hWXzFDMEk4TVljMElqbDZuOUo1N2hmUTJ6dlA0SERObUFjR003WEdFV29DMGxyWndPT0lJNVBJREpYYXEtMUY0d09WRVhDUEM2ZlJoRF9LTmh5WHdZMXZtMVpkcmZfOHJtVXdfQQ?oc=5",
+     "s": "News On AIR"
+    },
+    {
+     "t": "Indian Railways to Recruit 1,265 Station Masters Nationwide",
+     "l": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNkNaVlJ5a0doVkZNQ1pWQUJqT2NOTDBSa3Yyc1ZwTFEteGEzRHNVQVltTkdMSDNORXpnY1ZuUmVDaTFEUGZ3eHFWQTRISy0wNFFWdUIxWGVmb3h5NkZsMVFTS3dDXy12S3lPMWxOQ1Q1SmdKSVhtYjVGR3lGZkhtVGhobV9DLVpHdENLaw?oc=5",
+     "s": "DD News"
+    },
+    {
+     "t": "Indian Railways Consequential Accidents Decline 95% Since 2014-15; Kavach 4.0 Commissioned Across 3,085 Route Kilometres - https://indianmasterminds.com",
+     "l": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTVdnZTRQaTFrS1Z1M0RtbURNMThySWxvblpITVZMY1VYbWxvcDIwVFBwSjhuaUJSZVhfWS16MEd2U18zSmNNNndQajdXSVB3am5aN3JRQkFyUVlhRDBTTWZPcXJKWUFFWGVBSkxDdW1XMGU4NHlCUFlmVGJHZWpFYmFMSjZSRFl6a0xjTy1mdllYQWNHempta0Q2MFNVU0EzVlFaWDVR?oc=5",
+     "s": "Indian Masterminds"
+    }
+   ],
+   "ipo": [
+    {
+     "t": "Utazzo Services IPO GMP Today, Expected Listing Gain & Price Band",
+     "l": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WNkxLS1VVdlo4QXBHaFdoWF91cmNFckJ1LWR1R3VTbzNXc3NCV1BUdS1rcEdNdFR5M0xKYVlqanE5REMzSnN1djhpVkJCamltVXZlSnl5R09BQTQwTnNTZFhkS1Q3c3Eta0JXdWdsSQ?oc=5",
+     "s": "IndiaIPO"
+    },
+    {
+     "t": "Sillverton Industries Limited IPO GMP Points to ₹78 Listing",
+     "l": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb1c2emNVQWs5ejE2eExoajIxWWdHel93TDNDYWVZRm1SdzdBQm9Zd3JRbm83VEpNU1lXUm1pY2NRRjJfdmdQTk5YMVNxYVRCV3dfV2dzQnhmSURMVmphWEszQm91dE91d2Y1WS1ITWVXdjFRYU81bDVpbVQ5QkxxM05fR3BWR0pY?oc=5",
+     "s": "Multibagg AI"
+    },
+    {
+     "t": "Sagar Defence Engineering IPO booked 10% on Day 1. Should you apply? Check business overview and other det",
+     "l": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNd2M0d1B2Q2dnNE9NdVRxc1NuWEJRbllneXNxTUhPX3AwTXZHVExRaU5sTUhYZlF6a0MxNDdnemsydWVmTEdzbGItQkUwaTJ5cF92SXZIanNMa3UwMnV4MjZxZW1leXk0V2pxOXMteEpqbHJBS2VEWjVUZ2xkOW5ONmc5UE9LZTA0enhOSTVRRXFodWJvS0EwZ1VkbU1TWFAxRFhxV2plenNsb0Fud2V1MUVISGpZeElOZDlGRm9HcFlUNjBnc1RCTzRwUWhzS1Z3NGVLR0ltX01iYmNubkpZclNQQUc5THlscy1fbENCakhBV3hrSEg2T0lqTElIdlFVNFh4RTlTcTlScUJYUzdzTk1kM2l2bVVZNl9hMV9sY3gxd0FoVHRtWDhMWXTSAbICQVVfeXFMT0ZNTVdwdXRoYk40eURfV0tjbFA1dmNQYW4td19ZZURzdjVRQlBrUjExbkR1NEhSYnh3N2k3ckRQbWpxMkxGQnRjQ2FBQUpES0VMSjJPUU5CR3ZGY2NyYUIzTmZuMEM4WlliZ3VrRnhvSmoybWhLSk12LWt2WWQ1bWZ4WEZYZU1kOVlBeURXLVZlTjJBSm9zVXVfVDJmS0VDVFJhajZPaG9JcUltUU1ibFRuZWNRWTRQcnUwT25pWl9pQXZCV3B4TUc3SkMwc0NIVDNFVlFaaDh3c2VVcDBleHJQLXp3YVJEX3hnMzRTdjBweDluUWN6cEE0LUFUZGdwQWFKUHA0UHRmNUhVclRhXzFtU1FUaGwyUFZBeTh4WFp4bHJQSnd0WURRVGx1Ylk5enZ3?oc=5",
+     "s": "The Economic Times"
+    }
+   ],
+   "mf": [
+    {
+     "t": "SIPs, small-caps and profit-booking: Decoding India’s mutual fund trends in 2026",
+     "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSXRyYWlmLVk3c25VakhSLTlmMmxsQjF4eTNSSUxsdTQ3NWdDVC1LQWVaTlBWaG0tbVlnZ0xXdlZQSk10ZDZLVG1JbDNOTVl0aExHbmJYVG1YVVB0VG9WSVdVQTFFblpnMGF0dDdaQTFYMjBRRmFLUUwwbmh6Y0VxWV96OVRPOHFTQURmTUxwTXBpN25za3NnS2E0RWtHc21lT3QxMkZtdDBfd0Y2S3NoVE5NLUVITlI0RnAxdGFsONIBxAFBVV95cUxPQThSczFubXlOQXJ4WVJlRVdJeDEwWEgzYkg4ekxJaGV6NUZtd0ItYnRtNDM1ZmZNMXFLcVl6VjdKcE1RaGphM0tOZXpNMHc4S09pYjhUMDZqTGdTOUZlbWltNmVGLTJodGtOczdYSVhnTUhQNEYxWmZSUC1nSGZ1X2sxaEZMOVktM1Bpd3pUSG5XenlSbVdNLUllblVtZEFxS3FjZm9VUTQyY2cwWlJYbEl3cU5XSUtOQ1lzcXlXSjh2SzI3?oc=5",
+     "s": "CNBC TV18"
+    },
+    {
+     "t": "Planning to start Rs 10,000 monthly SIP in 2027? Check these top 5 funds with over 40% gain in 1 year",
+     "l": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNNEdRRFhkMTFHMEU2dmxvNDVHREwzQWR3a0MzSHBQbUQ4ekt5TVlYdGRGYkdsOVJ5cnROY1BDNGYxeFBwcVBxV1N6X1ZubEYxMWoyTDEzaVJNMDdqWnAzUUJWX0lnTFRpdnFOcHIyM3EyWUUtTTk0dkNXQkU0b1V6VUZVY01jYU9iSGR2aFNHbFd3M1RoTV9za0RGQzFRSEV5UlpRVmxsV2syZnotVGlSUjlDLTVXLUN6Z0tKVm9lVzE1TE5XejNrX1VFQUd3RGQwcjlyR2V6a2NpR0Z6U2xMTTFHSTVLN2x0UlQyc2xZaFFVaUZlU2RjUldQT1JKQUVfNXpoUnFiVWo3emstQTdnMkc3V3RxcUtkazlsWVJYaUxYdm8?oc=5",
+     "s": "The Economic Times"
+    },
+    {
+     "t": "Top 10 MFs: This pharma mutual fund tops 20-year SIP returns chart with 18.42% annualised gains",
+     "l": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRW9mSndPNXN5YUFMT3FjLWhGSDNyRTdCRlV0NDVJb1p4NVEtSWEyb3g5Um5vVW50T2JfdHRRREVySXkxanlwYU9qQmxyTnFLQXBhb05vbTE1MXJTRExtb2VGd1pua0M4NkJvQXFrMS00ZEpFeV9zQ0MtbDlrbU9iZ24ydDNCbGhLaW5GWkNmT0VUalhCY2hvbXBnaEJveVlJZURkUzhLQ0lRWTJfWDVZUjNDNXVyY1JGTzdwY1hGU0RJUzlNY3FEZzctbU8zMTZBRVlXTzFwZGdiS0hQX3BCQnI2emlUYk9wVEk5a1ZVcGpRVWfSAfgBQVVfeXFMTXd3bDdxSGI3aDdrSGZKdE1DamlfdW94OXNZVjdHc0F3NHE3ZUw2ME9XcWd4VzhLMFZoSTVoRXRrX29veFg4UjJRZjA0dG0wYUFlUFlqZzJlclVGUUlxSG1kVFRTNEVOTGNBbUxZSC1semRlQzV1X3YwTllYYkhmc0l1Tzd5ZFlUdHdaN01TZWs2VEVPYWNjWWlUTVBzdmtyaXVKS09kZ3JIMkV5NmJwSWJ6ZkJobHc1YTI5Zl9nak9MdTlZZ1lzWnpPa0x5enRTaml1Q1NpZFA0MlFkc3hseUtkY3ZXMmtWNE5na21qcnY5Z1RtTGFpNS0?oc=5",
+     "s": "Livemint"
+    }
+   ],
+   "rbi": [
+    {
+     "t": "RBI Bulletin flags rising subsidy pressures as West Asia conflict, El Niño threaten Centre's finances",
+     "l": "https://news.google.com/rss/articles/CBMilwJBVV95cUxORjJORnl4X19ETmw3YlJ0X0dNRmdZZUNDUlk3VURzdWM2YVpycUlMQjNvTVNBYlc5bHdfMzVrc19QXzBIUWFCcE5OTnVHZnJxYURsTnpoSlRJS1htZTJEcGxrVnFJTGZrcVdhd0ZhLXRuQnIwTmRRd2prV2VxdDdTLTkzUzhYOVJGVjgwRVVlYzdFaFFJQVNOcjVYUlBqV2VKUEZ3SWxSQ3pSN3ltMkF6a2Y0QTVDZUZZTm1Ma091UEI1R05ScU8tVHZ5MlFMU0dZWXY3U3ltdXVyaHlNbG1VN3J6MkZTd1NhRHZveDNBV05BdzFaQWlrMFRlblR3XzhRbndpRFNzVHFlcm9jTmJHUGo2eUtzLTjSAZwCQVVfeXFMUGZ1OWdxNnpSMUk0RmQ4NXJtU1RXWFdOWHJvaXBrNDZYOFVjal9OZVdzbk40Tk9iR1FCS0pzQk45Y3BYZ1RQbHhDWGczMkFYa2xuWFFOenVpdElIcmNZOVZ2SW1OaktnaU0xeFZwbkhFRFpNbHJackw4QnZVR1AxbzdEVUhhRFh3Mlp0S1B4SHdKbXNhOVN3bkxaN1FvWlhTaFRWeGk2RDlmTWJfOUZJOThPekt5eUJibWdwQnRmYXNVa2FBb0g4Mndfa3JEdWxhXzJZWWdEZmhBZGItMXZaTG1hTTN1UFEwb2xnalF2WXl4NDJhMU90eS1CQ1NENEdmbGlGWlZuTUtvMklZU2lRN3BLdEdTcVV0VkFDMVI?oc=5",
+     "s": "The Economic Times"
+    },
+    {
+     "t": "Climate-related risks add to fiscal pressures: RBI paper",
+     "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVHJMbHAwZ1E4LVJJZnk3NllPTi1kT2ZVbzFxNGJfZEtUbzlqM2dMaHEtQlZpWUxPUGlvM0JFMjNWRW1vSjBOTmVaWEc5QTVXaFdKUlFDci1rZ0pJSlN3TDZRZlp3cTBwVG9Mei03NXZCaUcyQmo1VlA5QVdFVnR0bDNIaXo5akM5d0VWMVdranRiZzExR1I3ZXZaYzdHcjEzVVRyMGp3S2wzUERtTVlzSEV30gG4AUFVX3lxTE50SElwNE1WM3o0N0tsWHNLSW1yYmRUQmZUTFNPcUZic2RYTFplMkpUMGJFaGptXzJic0V3WG15WkZ6TkhXRnVlM290b1c4V3B2OXZfOHowWTZ2d3Z1VkRuU3pIVU1LSmZ4am5YMm9aaE9oWjBrUVpGN3FwZUlWaWRESEdTQk1yZndCZ3N0anZDVUowczdLakdOejZ5eFlSM2pIMGh6OGI0ZWs0aFZfcnJhM21OZE5iamY?oc=5",
+     "s": "The Financial Express"
+    },
+    {
+     "t": "Banking liquidity and RBI’s liquidity management",
+     "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamxJeFctclpMaW40YTFMQXdTNlctendsOG1YSVBJTGdFX1cxU01RV2JsVnhnQUJ2LUNVYnJxa1BrbzhJQl94anV1c2ZlU3B5a2hPLV96M0VsZkY4NVFmbTJxNHNIMG5pT1BNSUpXeWcxZmw5eWNMelFHWWNuZmYyR3V2QXFYRFpUNHZXMDUyRmZpRnJFemhLNnZoY05wTjVrQ1RSajJvMHVNWExpMDJGdjU5QzI?oc=5",
+     "s": "Vision IAS"
+    }
+   ],
+   "fuel": [
+    {
+     "t": "Nayara Cuts Petrol Price By Rs 5 And Diesel By Rs 3 Per Litre Across India",
+     "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEZoOVhsX3FfbnVVaUpOSlp3aFdwM2pIYmdEMHRkeWlnbjNvbWt1QWhsVElmOUtxWWRjRGZpbkRGTThLLU1Ha2lWclFzaHI3VmpqLVFNeHhtXzlqU2FqSUZmVHFidGNYQzNsTm1BM3FoRHViX1dXRXBUWFdsZ3ZUWm4tWF9ULUhqS2tFLVo5MGh6NzJCQVVvMXBiLWJNamdUSHJldnBCZkxidEdlWEhscEJVSkNXOXRKU016c2hQZ9IBxwFBVV95cUxQdlB2QW1qYXExWGI4Z1ZfQUhWX085V3JLd0dUZzFUUEdwYmxDZUFXdU8tOERIMGcwMTREVG92WlN2aFZDSWZZN0FTMS1yZlZ2UnZoaHFmX1VvMm1ILWhEQlF3bUZYanJ4SVpxTTBtQ3J6TmRESjEyQ0c1a2F6T0FQUFh6RE1lcGUxT3hFR1ZZVk96c2J2cXN0MGtOWThMQ29TbFNIVzlhUEtVY2Z2MWpoem01blJJd2JXWlpxWmd0UXkxcG9ZaWFV?oc=5",
+     "s": "CarDekho"
+    },
+    {
+     "t": "Oil PSUs suffer ₹88,153 cr losses on petrol, diesel sales in Apr-Nov: Govt",
+     "l": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM1puU3owNmMxNWtBV1ViWkFSaEZEQWpfRzVQZ3VQUll5N0pHSHh6LWp1QnJoMmVYYXdDUG5lQTVBWm5TMlBTNC1Za3Y4eFRfRXVTZmp0YlR6d2RtTllac05GWFJMWjhmbFp6UUFhRVp1aW1yUkdfbS1FZ09QUU9XME44QlczdVlGaTI2c283eV9xcVF2V2FKbE1HbXBRRWpicmFGbzlPV1hfNFVDcDNtWmRvM2FIS1NvN25OMllHXy14RlJGc1liMGpwRm91cXVHVVIyUXpXeEPSAd4BQVVfeXFMUG94LVphMF9FYXJTWGsyb19yS1B2VWJEQUN3ZEkxeHJzYnJGNlRESG1vaFlicG93dXZ4ZUg4U2d3Ykh1aDJ4RDEwa0FlTXZncTd4OFhLcnJYZTBLdDBveERabEplQXVEb0I1SkRwX2RGcW5leU4xTno0SW1GeThCQTVOdERBNWdOZXM4MHJRdzdFNXhEY2Z3eEpJT3RHNl83TEFoTzlJV0dGZjNWSGoyUWd6QmhHOFFTSmlhaUhqV0NfUEFGN3pDNDNwNlA0bGZfangzU3JuVk5ZUEdZQjRn?oc=5",
+     "s": "ET Auto"
+    },
+    {
+     "t": "PSU oil firms suffer Rs 88,153 crore losses in 8 months, limiting scope for petrol, diesel price cuts: Govt",
+     "l": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTldKd3hDOW1FSF9wWDVsTzNNT0s3djVkdFF1dlJZSGVEMk5Mc1RicGJhUnRQamRYUDNianNkMVlHbmRaMjJwN3U1SXhpckhxMGg5V1B3QnRGRG5hMlo4THN0ckQ2MURGN0FaMjdjdDVDUmVrVU1hYl9zYjEyOG80OFVxNFcteHEtQWFOdTQyZlZWaTZFT3hpN1JVU3JrWmZxbjI4Mk1kZ1J5dTVwbGtsUjA5cVB1YTBya3N5c2lRbzMwUVFaZGh1R3E0SnJoT21sTjhHQzdIMTAxYnVqVmliaE1tUXlJTDF3VWFz?oc=5",
+     "s": "ANI News"
+    }
+   ]
+  },
+  "world": {
+   "epl": [
+    {
+     "t": "Premier League Festive Fixtures: How to watch, dates, details as holiday season arrives",
+     "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNalBQRy1KLTVBWHA5Tk9mT3N4dUNfN0pILUtab1dtYkNFNVIzVUxxbjlMN0wzMTFkaUdoR1hFNUR3ak5jTUN3TmFQTmVsVF9mc1Y1Z2gxUDRLbHV4U2FZT1pZNHZfMklBdDFLN2IxMEowUlZMOThCXzQ2Yzd3OFlhT3VQZjNTSTNlWE82UjNFeW1oVTNxdnJUYXVfa0hUX3NsLVJrOU1MMUZsWjgwTEZsM1ppRmdHTElLOGxxVEF3aw?oc=5",
+     "s": "NBC Sports"
+    },
+    {
+     "t": "The Scout’s FPL Gameweek 17 transfer radar",
+     "l": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMUxpeUIzTm1xUGRZNU1fek1xMWVwdTN3LXFUcnZQcTJReUd5T1ZBYkJia2NIalZpbGMxbUpoc0l6ZGxuRm8zSnhWZWJ3RE9DNWpaOU15OE1BeXVQNEF0am5qV2xpZkUtMjIzRXBxN21YTVVObDNhaFFlSkhRc3dtc1RMdXNyTUF6aWxYYUFoMlc?oc=5",
+     "s": "Premier League"
+    },
+    {
+     "t": "The Premier League Standings After Three Years of Sir Jim Ratcliffe at Man Utd",
+     "l": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMUZEbkoxUnVoZkZsbHBOVDVIRTd6cDg5VFJKWGFqVjFQd0xxaDRBU0J0cWJFSEV5VFpQRWFsTWVCWHRaekJpb2U3dHc2RE02dzk1Zlo0TEZmRzEyNTBhby0wYWd1T3V6RnROMUZCTWhNbHBCcDhGQnVIYm5Iel8tSHgya0kySWFxVkp3amgwNVgyQjNFS1RwMkVn?oc=5",
+     "s": "Sports Illustrated"
+    }
+   ],
+   "ucl": [
+    {
+     "t": "PSV Receive Major Fixture Boost Ahead of Crucial Champions League Week",
+     "l": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOVc0VUNjX1RkUDVJZFBhYUdabTgwbFl3cGlHdGJESHlCWUJTb0laSHZOQWJ3T0VPUi1QSHhHZ1p5ck55c2FJMEdWaGRWV2NMSHlpeEJWanNNTHFldnZ6WDM3RFp5REFJUTdMN2VSMXBhYzNuWXIwUmpRNThKV1cySUhsRndodF9NT1ZtaTB0bFk?oc=5",
+     "s": "Yahoo Sports"
+    },
+    {
+     "t": "Champions League Predictions: AI Score Picks",
+     "l": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWTZGUXpLcjBsZFFjNFVNN3NhbTFoUm15RVhHM3cxWW9VcTMzZmt6WWVFZ3Q2YjIxaTRkOElTYXhuUDNlT2l1bWlsblRFLUpmNEhrVUhWcl9ad0lPclctNjAyN1NGS2FTQXAzQWxsSTBIZTFQLTcxY0JGc21wakl2NFMzT3NRcEk2ODdiWmxmN1dBdw?oc=5",
+     "s": "Squawka"
+    },
+    {
+     "t": "Team of Week 10 announced: Vote for the Player of the Week",
+     "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdC1TQnFIemN4NE42aERsV0RUT3lHNV9yQnZfMXhYcDJZTGZMV0NmaThwcmpmMGFLVlFySy1oMXFNWWkxTjNFQzlHR2RsdWowMjV4NHlURm5jWEEyX3lQbTA1cW1NRlFUV19wLTd2NVhsSklzby1taEdEb1B6cEhPRkJGekxPZFVqWVpWeEhGSXBDakUzX29EZE5JTWw5NGJMMnBfNVhkNA?oc=5",
+     "s": "Champions League Basketball"
+    }
+   ],
+   "nba": [
+    {
+     "t": "Miami Heat vs Boston Celtics Dec 25, 2026 Game Summary",
+     "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBSUtwT01MQmpmaHdmWlhyVmdlUHhhTElCR0Jmb1JGZWU4eXprazU0ZjhKRS1zMU15VFRVS1h3QTJ3OVg4cUdaS3dsLXVPX3lrcV9TaEtQY0V5QQ?oc=5",
+     "s": "NBA.com"
+    },
+    {
+     "t": "Could Celtics Pursue Six-Time NBA All-Star Amid Reported Nuggets Split?",
+     "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTDlkd3pTLWVXMVBEdDZ5blZPMFYweDhGZTBUVzBwMF8xM25zS0FoN0RUVDI1QWNsWGNUUGJmNXF2M1pUbXk5ZUF3RHlGMXFfUlFjU0NEdTJ3eWZiRnNrMkM5OXJ4T2EySWJBSnd5NGt6Qi1QMDFyVjdsMy0zRG1SR25RYzNQakxYRGc?oc=5",
+     "s": "Yahoo Sports"
+    },
+    {
+     "t": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
+     "l": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbzk0Mnpsby1EZF9Gb0p4cWIya0M0UTB0eUtKSXJKVkxfeEVPeGM4c2JzWW9NbUh6aHg1N3NPMWJENjVLU2lVdHpsbHd6cjN1X2t6OGRNQnJ2UnJfcTAyUGtoTTVoOTZvT3RIN0J6OXVVQUtXWjM4Xy1EUy0wQjZUa2ZhMVdBSVlqLUNEMUhia3JMVGpJdEx3bEZIZw?oc=5",
+     "s": "ESPN"
+    }
+   ],
+   "f1": [
+    {
+     "t": "Kings of Leon complete star-studded line-up for Abu Dhabi GP",
+     "l": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLWNOVkxlSkppd0d3SEJ3VER0SGlVWW9OZkxVUnlZcTQ4LVp4UmMwN3huQ0xHTmp1VU1rTVhpUkg3RDFyS01qR0xBTHJqa21GVzA0OElsVnd3ZXI5VFZjdkRNbEJYZFBlVHBiVk95UHhHUkEzMF9rem9GZkc3dzFydXlsZTRHM1pvME9uZXI4UlBNaGYwWXNOeU4xMzhGT2tDYVd0d21LX2NZSnBpMFRpeWhIWEk4MkRBQ1RRR0RTS2lnd3Q1WXF5ZkFTRExlMkFobFNDY1p3?oc=5",
+     "s": "Formula 1"
+    },
+    {
+     "t": "Sold-Out Grandstands And 29 Billion Social Views: How Formula 1 Broke Records In 2026",
+     "l": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY1NhV3A5X2dPMHpoOFdGaFFYYjNleGN3QnB0U1FMNXJ6OENGU1JaQVV3aWFIcEpsZllfNU9KcGlaU2RyS2gzY0JfRmFNajlnLVk2Yi1VM041bTRUZXhMUUhsZTJ5N3BXVEF2MFRmWVctV1MxU2hEbG0zeXRrN3c2WkxVc19PVFF5dEpsU0VyVQ?oc=5",
+     "s": "Yahoo Sports"
+    },
+    {
+     "t": "Why the Monaco Grand Prix is special",
+     "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRkxGc3BMeFdiSWZvUEZITUZSTFhrV3BGTHJkWmR1b3ZSS2ZHWU9CMC1xLVk3N2taVFcyQ2U0el9PenIwOVZGdjhQNENmcnZQejUtbUFBNU52SUdrN29RRlpZVmlKcF84YmdwQzg1dG5oQU9fTk9qZTlZQU51Ukotb19CNm52R2VhcDNwWm9NLWhsTzRDeDRqZmg5MkZLVUt1WkxGTlM0S29XdHMyaERLWGs4bUx4aE81T2o2Ml80ZmwyWThuaGlTMDhha3c?oc=5",
+     "s": "Formula 1"
+    }
+   ],
+   "tennis": [
+    {
+     "t": "Live tennis on TV and streaming today | Full ATP and WTA schedules",
+     "l": "https://news.google.com/rss/articles/CBMickFVX3lxTE95UHRNcGhXbFZSb3RUUHlVTFhlaG1IbEZKX09OVWVFWmFTZzNQSV9aSmdSZ2s1dXduZ2hzZXpZVXBkdmhkZGtkc096MGFXQ3NCeEZ4ek9lWW90bXVqb0E2ZjZRVEM2SFBNakVOYkxZeTlOdw?oc=5",
+     "s": "Radio Times"
+    },
+    {
+     "t": "Badosa calls WTA pile-on against Svitolina 'a little bit sad' after two-hour YouTube interview",
+     "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PREY5Umx4Mk1JS3QwanNJZUpZTzFsNVpleThrdTRHZDZmam1MV1RHS0hZMWF6RGZNc0hGVkVQR3c3VGwyWVMzOFMxcXRzOUE?oc=5",
+     "s": "懂球帝"
+    },
+    {
+     "t": "Nadal still tennis' Instagram king, far ahead of Djokovic and Federer",
+     "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZG4yUnRfZDZ5dUtXZk1sNEtWZ2c5NDh1RkFnSmo0MVpRNkpIeFlIZVVOTzI0ZmNOTlFCdUtrWGUtSHhnYnBGRGdtUFdvZHoxaXRWVzVERjlUcksxUDJ4YlZfMDFYYUJtVnRSNnZlY1RiVWl3TnczcGJjTVJaSXhoZ1NIV2UwWnA1ZEJRUnJn?oc=5",
+     "s": "TennisTemple"
+    }
+   ],
+   "us": [
+    {
+     "t": "Russia and Ukraine Accuse Each Other of Violating Christmas Ceasefire",
+     "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeld2bGxjZ0tGYjFkLTdtMXpUMEdnM3NpNHdpYXEzUEdsM3dtZjViYklkdUl2amwwWkg1M3dkaHF2OXEwelhuSTRHMm1fcVBVOWNHLUZEd3pvUktTRDRtY09ub0N5Wl96Z3FIdFY0MnZnSDNJLTNZT1hPRG5QMzlBY2RCa0NoVTJ5SFZLa1pQbUtUNXRLYWRBbzR4ZVZHZ1dISjlObXhhWFoyMmRWeUo4UlgweTZRbEdQ?oc=5",
+     "s": "U.S. News & World Report"
+    },
+    {
+     "t": "Trump Says He Will Sign a Bill Curbing China's Access to Advanced US Computing Chips",
+     "l": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa3pTeUhDWURIODhjdERJc3VYRW1iNGp5dHE4STJNVTMwS1M1dmM5LUUxRnJyRXd3cEN6eTRWei1icDhKQUNVdEtNdkJWbWtBekwyTEtUZWotcm93NjBuM0Q3cDhINDNjUDlhOEQ3SG42dnk2WVJzQTk2T3BPQkFpZVBNcTVrVkJwZE1PUVhYTkVWdmZsR0tLeVg3QVdCV3JNcFlfcFRfRVlvNDltNmhHUU1EWm93TVBJcU92ellwcHNHZEtZYmM5QkxIUUd2YzVsSktUaFViMA?oc=5",
+     "s": "U.S. News & World Report"
+    },
+    {
+     "t": "Australia's East Coast Battered by Rare Christmas Day Storms",
+     "l": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVVExNzFWcUJwNmdDZkdVbnBmUFRKckY0Ym82azVVbjFuYzczREx5MXlOMGJ2YWx6bTFQOGc4aG5CMzFVSk5NbHZkbmRFOU41d1BqVDBQRUxfLVh1THUteW1uR04waW9KUS1OaEI2WnRsamZzN2Rvb01LellhT1ZNRllWZjVMSzVObEdKZHdaRkh3VXJ2R21pUTZycE1tUzZTTHJQSThrN2hneV9sajBYYnc0cw?oc=5",
+     "s": "U.S. News & World Report"
+    }
+   ],
+   "eu": [
+    {
+     "t": "EU Funds Continental Development for Corvettes, Unmanned Surface Vessels",
+     "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQmt2ek91N1Q5X3BHZUQ3R2ltVDVnN0Y0Y3prODluV3luNHNrZDI5dXpuN2lEOURoSzNLQklFN3p0clAyNUV2cV9FcXcxQXVTMkZIVS1SMFM4MDZvRkxQSnlncmJ3TnN0dEtubjdNN2VadVBsaGlXSURDdlZkUjljT1dLNnFweXlrU3hFUU5POElDNTRXaFlkUnRjNEhGVmRzUmZsSUdJOA?oc=5",
+     "s": "USNI News"
+    },
+    {
+     "t": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+     "l": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUlVoZlgyM2IxRFd5eVBGS2JxU3BuYVFrNU1KTlY3Q0ZSQWItQ2oxQXRUXzB3b2h2Ukp2UHo5cmJZdkpDbDRkUXc3VW9qRmRONDdFbHk4QUcxYzdCZFVnSXF1eW12X3FuOUhEdUdYY2pIaVNmOURuUlUtSFg5b1dSTjZsTWnSAYoBQVVfeXFMT3d6ZW5kbjI2aV9wZHdHYzJUdjdKalNWVF9tQ1EyeUlLckNvek92aHJ2b3RKeTNscGlxLThDTTZ1cl9Vb1A3SnpCZjVrWUttaF9waklFcU5LeDdUeVNJQm1ndTIwWVUyNkhORTZHVDRkamFPdWY2MkdXVW1vN25Lb1hQQlkyRDc1Ylp3?oc=5",
+     "s": "Al Jazeera"
+    },
+    {
+     "t": "How Europe’s auto industry fuels humanoid robot growth",
+     "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdXRHdURaQ2piaXVHU2N6MV80enM0RG9NRUpFaVNrWEVRRHJPWXYwTFRIc1pZNE9oQUc4bjJLUDU1NUpzdWVzYUJEaC1FOHFKdF80TFU0ZFBLX1BaanZXcE9GQmFsRFRpRWl3a2pnNzdGQXJOc1BnVmRrYjFHRDhXNGIyZ1FULVdZUGZVSVgxMDFMZllGbHRXT3J2LWdUdw?oc=5",
+     "s": "Automotive News"
+    }
+   ],
+   "asia": [
+    {
+     "t": "Pakistan launches fresh air strikes on Afghanistan: 12 dead",
+     "l": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGNCcWdGVE9faUFqVExYNmUtU0daajB2LXF0RXpOUmFxTUUyWVBkS2J4QnUwUVoycXpyR19YYWU3dHVYWU9LZDZpcnQ4M1c1Wm9ZQ0hjaXFwLXZaaWpRdVg5RmE3cG9HcE5tVXd4VEZBT0JXbjM0MEVRYkhLQW5tWk9BNnhRZGN0Q0dITjFPUk5fZi1sSmtDa0xPOVM0NUhWRlNYNDRn?oc=5",
+     "s": "AsiaNews"
+    },
+    {
+     "t": "Scam centers in Southeast Asia tied to billions stolen from Americans",
+     "l": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZFhYRVJiSmlvcUVxVjYzQlZNTG1UUTRGbHd6TlB6LVhnWWNnVW5kNXFKLU02ZjRlZFdOMFFDSlJKR1FlNXJ2OEdwWXM5ZjEtRlkxZWtJMnB1VW9zZWVPeEdmb3gzbVlKQ01RMTVNWDJsMWNpbVZtYjdSQ1RkRERtWjlUcjJDODliRkV6TmFXM2I5UHVMa2x1LTc2WdIBrwFBVV95cUxPc25JeUlRSlJTNlBDcFVjX1VvQkttbm9YbzVHbVllRlNkUVdFemptT01wSHJuMl9DNFgxU3BjcGtDanJDX1VVZ1QxRlNLb2Z2VVlXYW1EeS16b0lGMjlUcnNiSGo2UFp0LWliOURNVzh0Z2FlM0RHX1VNTXhPZXZmclE5Ukx2OWRkUDJyS0ZONFYzQ0JIeUQzNGdlb0R6SVh5Q1hPbElUX0JTSVY3WjVr?oc=5",
+     "s": "AZ Family"
+    },
+    {
+     "t": "Photo gallery: Looking back at the 2026 Asia-Pacific Regional Conference on Ageing",
+     "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeDFLOVd6cFc0OUhFbXhIaGFJbVMxT0E0WjkzUU9ERVg4UFNfbmtjbVFpcGstYlJmanZvaTRFOWN3a1FLRFpBb3Z3Xzl1X2JMdFFfUWc1TE1LX0NXeTZhN3lfRWc1RGE5VDJMVkNocUI0aXF1eUgyMkFjcEs3RWVpSmNpd3VNVGZSR3dqYlN4dGdRVUtiVkJPRFZaTHFxdw?oc=5",
+     "s": "HelpAge International"
+    }
+   ],
+   "climate": [
+    {
+     "t": "Five extreme weather events in 2026 where climate change played a central role",
+     "l": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPclB6UFBQZmZoU1RDOG5ySUQ1UWo5c2pTSHhaT3N6NDdTeDZWbTNyTVpfS2gtMHpmNEFoU0V3TkJfeGRhMjFHT2x1NmZTS3FTNjMwQWRicDVzYkxZTVI2d3RBdkNBZlNIazhnNkxmR3dqdTI0cjFXWlVzOGpIcmp1QWJ2SmdaRFhzYXBTbldQS0FzSTNaTG56QjhKVGIyOFJSeW92V1BVcXVrUERnaHJQOFhfeHcySG9CNjdR?oc=5",
+     "s": "Mongabay"
+    },
+    {
+     "t": "The Year in Climate: The Planet Kept Warming. The UN Stalled. Voters Revolted.",
+     "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HblJJTWQ4b0FRUFBCZ1hZNjJUT216Q0VXejNjOV9TNWY3ZlByQnJablJDblJfbHpaN2laNHNMeGMxRXdfbWtJMUdmYi00R2JuRjlJc0JXNlJOY3BMUk9odUdNdVdCVmJXRGw0QXRQUVJwRE0?oc=5",
+     "s": "Inside Climate News"
+    },
+    {
+     "t": "Climate change is a 'global health emergency' and the harms are accelerating, Lancet report warns",
+     "l": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR0RmVVk5R0R1SlZ5bmxUd0kzbW43UDl0ckZYMUprTl9aMzZ3Mzl1NkM5bUdaUTlkMk51eUludThnbFAydUFfekFtMUcwT2pjVUVGS1YtN1JKS0ZGMjRJMUVOTzJna2ZzOXJIb2NHRE9YMmlUSXI0ZTRRaWlMeGxCa2dPdGNzZGFCUWVqRmR5aHBuU1hRc2VCc0FpUnFwRGVmM2lCRnJBaXNUUdIBrwFBVV95cUxOQVdGZGZhNXpYX1dYYVJkWVpEVXQ3cUF3aVF0TDhLQWJCZU9zWHhBb0dIa2NMTk5SWC1fem9OV3FBVWI2VjI1eEJ5SFhjZEtLano0TzlWT1hxVFpqYlNvbF9lNnpfQV9pNGpud1VjNWRsb2JyR3c1M1hGdTY5bnZsWjljUmlWcnQ1eDJ1NDdUNjh6VEFyUUNlcVdBZk14YXFNTDdVT2p2YmR6QlVwT3VF?oc=5",
+     "s": "ABC News - Breaking News, Latest News and Videos"
+    }
+   ],
+   "geo": [
+    {
+     "t": "Geopolitics: Global Ambitions, Strategic Resilience",
+     "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZZFZ2VjdJU0dKeDhZV3I4a0tQUjZfbWNIMzZLeTRuZmdSazJ4blA2ZGtMY0R1b1p0Q1pCY19CNWpsTm9ocnJVVVp6OGQ1c2NsRUtVYW1qU1JibjFfUmllWW9WZVhfNHFuS1YyNTJhUWQ?oc=5",
+     "s": "Teneo"
+    },
+    {
+     "t": "China, Chips and Geopolitics",
+     "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rSGFzMllfZ1JaX2ltQzk1aFlZRjd4ZFk0Z2dkZVhlYVI3dmpNQVowTXlqdkJUb1lSREV3bm1KS05keDYzcWJaNDIyTW1MZ2dyUDB5NWgyZTc0Q3JFb1NrVUc5bFN0amNhNFU5NA?oc=5",
+     "s": "Geopolitical Futures"
+    },
+    {
+     "t": "Four trends that defined geopolitics in 2026",
+     "l": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObzRfbEVpbGhYSVdZUHZ0c1Bmem5iMlNsMnZKN0JRVkJBbS00emV5N1h6OWktakxxZHo1N3FWY0xFeXFBQnFhS00weS1na2VuQ1g1ZlpuUWFsMl8tYlpTMHoyaVRDclJYZDFjTG9GWmh0NlhUdEdJaGVnQ05tbTRwaUVGQjFKa0ZXc05FUU1CTmtaZkNMMHlFdGR3ZGt4SU5pMVBz?oc=5",
+     "s": "World Economic Forum"
+    }
+   ],
+   "holly": [
+    {
+     "t": "Police investigate drowning of elderly man in Hollywood",
+     "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcHZlSzNHS3dOOWhnWGV3TFo2VWk0ZTMxbGlsWVlyWXpEbWhoSXlyNV9JMEtrNHJ1cWtvZ2J2ampnVi1kRktuX2R6WFlaazJFN0NFek1scDlHNlVZdW9wRXc1Tm5FbFU2b0FvdzlrMEMwV0VXQXNjbTRhdnB1b1hrYk9lYUVya0ZManI0SXJYQ2wwXzVPTmdCcE12UEVWVW1OTHfSAaoBQVVfeXFMTlQ4aGJDamNONlpVNUJEUUloQWlDNWtfRUVmS3lSaGYtcTZMNDVqUEFRTTlJNzFoSUlVRkNGRkM5bmNxLWx4Z0JuMXFjbDNsUFN5N1FPczdCREZlaUoyWHkzZGVCX0xVUUJWTW43WHhBeUhLeTJjbk5scnp2aGEwdmFfY1pkeWJLTHVUZGZxSzZKaFVsUlpfUWdoelVLUTBLM2lEX2JQTXFjZFE?oc=5",
+     "s": "NBC 6 South Florida"
+    },
+    {
+     "t": "Rick Du Brow, Longtime Hollywood Writer and Columnist, Dies at 94",
+     "l": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMDlrWk9HRVMzdnBTN2NOU2hESnRnR0NLSklrTXFnNGZVMW12YldHcFlHVjliU1JfamdvYkVKWGxrZ3dXZHZhU21XVUE5VTNjeTVjWGxSYWxiTWs4enZqQV90cjE3VF9Fb2xEaWk1ZE1BRWtJT3dWVmhKa3R2eTFOYk40MWtJYzJHbFpURjdjNWtBZFNzckFzNFNpR2FNTUYyQlRfUnNpZ2R3dUZnaFEtaGxHYlpnZEV4ZjJZ?oc=5",
+     "s": "The Hollywood Reporter"
+    },
+    {
+     "t": "What ‘Mr. Irrelevant’ Reveals About David Ellison, Hollywood’s New King",
+     "l": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMDh0WWVKa0dkTlJkeHV1VjFXNzdlQUU4MUlKd0JlcExjVld6RGo3YUR5UGZDeHRVZmdkLWxpVnFuVFpWdUJYRDBTN3dYRm81X0o5R0lzMEdOSlFLT20yMGh3LVQ5UmRNblZPdE1pMWdfaV9SNUc1azNObzFVLXI2bzFiRWlDUlZuUUZFTlNn?oc=5",
+     "s": "The New York Times"
+    }
+   ],
+   "stream": [
+    {
+     "t": "What To Watch Christmas Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
+     "l": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNmhOQUtPQmxzbHR0Skp2QWpZS19WWkhYYkVFNnVPNmlORWItTWpGYllBS2Nxb2wwSmdidllJdWYtWDlCUVZwTmJmWjQ3MUxDeGpJcEthdmgwUUV2WDNnYWRFY0ttVHJBMGRDWXpncVFva3A2Z2V6MmhZQVdrUVM3RTNtYTVSLVJJcUZTNWJ1dXhiVlZRb0d3MHJFSV8tNkhKYUR0QlQ2TW12YVhHZFlQX1BWMjZ4cEkwM0tnMk5kOHpURGNTbE50VVJRd2VlcTVJRGpaT0JGTzJGdmk2WnlxaS1lYWhjM1hxdDlIU1VaSQ?oc=5",
+     "s": "Forbes"
+    },
+    {
+     "t": "From 'Cliff Booth' to 'Ray Gunn,' 25 movies you need to stream now",
+     "l": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdjlRSGFJR2UwcXk1dncxelZaQW8xTVZMS0FrVUlzRXFjQ0VSekk4VVQ0WWtJTGxlOWhNaWN0OTJWWmNLcXNwZkIzTWhlQ0g5dnotVTVscXA3ZFdwNTlwZXZJMEdHX29wcjRudTRMLUlsQ0xmeXRNVWZmSmV4MmFIRDlMWDB1ajFUdklnSVZRVmI0Q0ZkaUdTRlhVZnlwTVJqYUpXWHVDQ2RhUlFXelhHNWljY0hVQTBUSHJSRXgwN3M1Y3FoVTVLVjRaRFVtQQ?oc=5",
+     "s": "USA Today"
+    },
+    {
+     "t": "The Murder of JonBenét Ramsey Rises to the No. 1 Spot in This Week’s Top 10",
+     "l": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TbldZZ29IMXhtTWtEazBhYXhXZ3lVRnBpN0hraUFKM1ZRc2tyWUduQXl3Qk14YWNPSzVJT2JzU240WlVfNTM5aEY0ZGJlVjlJQVIxX2ZtaGtDWXFtMHN3RmhFRmh1bExDX3M1U3JVdw?oc=5",
+     "s": "Netflix"
+    }
+   ],
+   "music": [
+    {
+     "t": "George Michael’s 10 Best Songs",
+     "l": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rUlFEUmRYZEROek0xV3oydkdmZS1KWjJJTVEwdXQwdlhWZ3diMkpMbjUzZG9OZXpsdWJ1OU9UZExoOFlqX3lta0c1b2ZyNUdublFGbHppN2pTUkQ3anNPZG5sdGR3RDJLaHktQ3JKVHRKeGRF?oc=5",
+     "s": "Clash Magazine"
+    },
+    {
+     "t": "Morgan Wallen's new music tease 'Don't Let Me' goes viral as fans await official release | OutKick",
+     "l": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPME5VUHFWbFJPRlJySE9rT1BKUXEyQ3lvWFJTU0E1NzBEWG1SVHo1c1l0Y1J2SGF0aWVkX0JMaE1Ld2tIVzlZcDlTV00tWnR6NkVBcTlhVm1ReThqMnZyckFTS2Y5UHFMRlhwOHB5Y2lvbTdVXzJXcTZoU2VHRlI3bks5YkpJdDQxS3c0S01XTmtTemRONkRfTzN2QUVhaW8yS3lOTWFpWm8wcTFnVVEtLV9fV1Vxb3R0aE9FMg?oc=5",
+     "s": "Fox News"
+    },
+    {
+     "t": "12-year-old pianist brings Christmas Eve music to Myrtle Beach senior living centers",
+     "l": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObHc5OTVaTFpaTm9oVk0tMTV2Rkx5NTduTGVMR0dkdFB5My1MVXVIOXpIdzhIRFhzWnpsZHlJSzV4QkZrYmtuY1h3Qi1mV3NlLXVBU3Z0QXlNLW45cGlHMEI2LUhDWTdBNkw2YzVoRFgzeUI5dWJmOXpmREVjcXdsbHpBRWJqRXJpdXhmQTJYSmFSTHRzS0cwcmRoVTJRWHVVLUg0bE9Wc3dpMUM5bno1ZnlJR1NOd1lPNVhXYklkd0FiQQ?oc=5",
+     "s": "WMBF"
+    }
+   ],
+   "kdrama": [
+    {
+     "t": "The 10 Best K-Dramas of 2026",
+     "l": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVNlF0N3ZQOXZOaFFsZTlyd0djTmNSOTRiN25JQkg2V21fRlRhVTJUQjJHRXdwSmtNWGtLR1E4ZDhmX0wzNk9KUGRJZzVacG1HTUM1OFVHLWlBYm5yajljTXU3UmdsbGt6Q0pZRFRmUDBBb0NjVGJDUHR3?oc=5",
+     "s": "Time Magazine"
+    },
+    {
+     "t": "Kevin Dockry interview Kim You-jung Park Jin-young: Behind the Scenes at Dojeon Media",
+     "l": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMndvRDM2aHhZMEtHVzV2M0hoWlFITGpxbnNNR0pyUmxuZFltdWJhX01PMG9BYUsyUDZ2aFJvNFFCd1hGcnVhdERZRzF0SENET2JHLUVYSERjRENYc1BHRVY3QU5tSldYZVJYSVZlMEhzbXZMSHhqSTBrcWtNcFlvN21odGFXSVF3SmFMRHI3UnVBUjRobGEyREtjbXNQUmFTOXNza2prUUw3UWZtcTV0X1NXbGJ0NEJlVjRUdHNqVFpiZklwUWFwcg?oc=5",
+     "s": "Dojeon Media"
+    },
+    {
+     "t": "6 period K-dramas to watch if you love Netflix’s \"Tantara\"",
+     "l": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUW5WNTNudlp1VHduMlBoOXVhQ1NSQk9xbFFwNGh5QTVad25OVkVZUzRGLV9aSUszNDc3Rl9Sa0FwNU5naWl1QW1DVEZ5SkhKaWlsVlJ5YUJHQzhfWXVDMHlmMUJpazlFU2dNOTNpRkVXZS1za1doM1ZvWG1jN3RqZ2lCRUpwdVhyVlhCeWY4b0dISnFwMHcyZXFnSE1pMnFBMUhKSC1veWZOWk0?oc=5",
+     "s": "Hashtag Legend"
+    }
+   ],
+   "wai": [
+    {
+     "t": "Optimize cost and quality of AIs with Oracle AI Database and LLM routing",
+     "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSHdOWXoyY0JWZmZmMW5sajhaaC1ULWpBWk5lcW5pRTRWUWdRSnFzRFVZaUxhZ2J6c3BpMHBkeVhyVVhUbVl5V2F4aXFHeWhYMlpYc1J3eHVLRVMyckxXTXc4THQ5Qzg0U1YtMlBZYWJJdzVCRjFCWDZxM0dndzU5VVA1RGhwRFdBZXNTYmx2QVZaY3NDczJXZ3ZsMEJRUW8yN2hManA2WXg?oc=5",
+     "s": "Oracle Blogs"
+    },
+    {
+     "t": "News: CoinPoker bans players for using custom built LLM real time assistance",
+     "l": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVFBHWUFicDAyWDZJWFdwemJiZkZOelR2ajdpdDBERzJMVXhlRzlpLXJ1VGJhV1kyREVSdlduaWhzLUx4a0xUeW81aTlrVWUzVWQ3VldfZTRpR0NneEZaOThQcG1kZmwwNjdqZm1INFFKT2thcDBzaW5uXzhLMHFKZlNXWno1TEMtR2VXQi1IWUZnX3BjZFhnTzJYc0ZEdmhBYUFLNTJtSVNQcm02LS1rYlRFM1JTT3NxQklzS2pR?oc=5",
+     "s": "PokerStrategy.com"
+    },
+    {
+     "t": "Could a dual LLM system make autonomous sonography trustworthy?",
+     "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFVnZW9ITkJaRGJCdUZBVm9iSmZNU3FKVy1NTDJsTU96dkdrX19rN3phMkpXTWVtQ3R4NFVCTFhucmRIanN6c0lUNDFnZEFJNk00ejFpREhCTW45bUY4NUR2MloxMEt0QS1Bek9uT0ZtZWZ2Nlprc1JydVR3SlkxT2l3NElNR0RfNEpvQWpzOEg5eGdjTjJNMFFmSTVFSmM?oc=5",
+     "s": "Healthcare IT News"
+    }
+   ],
+   "bigtech": [
+    {
+     "t": "Big Tech Is Dragging the Market Lower. Here's Why That Matters for Your ETF Portfolio.",
+     "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUERRYjZoM3dDV2wwSkd0bWllcWloei03bGVUeHdLT3otT3o1bl9rMWhPc3ItUG9xZ0NQQWpBczJvUnZhclBNb2E2QjJsVDgybml6NFFxdENzelhSWTNyM1JJN2hyN2RFRUJIelM3Y3plZjFYRDVtajVBbGUzN1lGdFBHUnhvTXdEX2FKeUN2Mk1IWDdVNVVCanZnTnZabndQ?oc=5",
+     "s": "Nasdaq"
+    },
+    {
+     "t": "Standing up to AI, Big Tech in 2026",
+     "l": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaWw2cEw5RXl5TGVSMlVnUWIxWGVoOWZIN0lNSmdUN3pGYVkyVWhPNW1iVzBrM3J5MWZhbnAzdzRCQVZVczBoXy04S0UtSUdtT3JrTEtVWjhtSm9ZMUkydG1XUTFlMkZ2WGMxUnhoZDVDVUlMR09Yd0NzQmNqS2dRTFZ4ZmlfUHdVLVJEWnRGRURkRkRJNjlGbWdxby1aYjh2TnN1VGRucllfWjI1azVR?oc=5",
+     "s": "Fairbanks Daily News-Miner"
+    },
+    {
+     "t": "Alphabet Has One of the Cheapest AI Valuations in Big Tech. Here's What the Market Is Missing.",
+     "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbW40S2Q4RVA0dFFqc3lqcHdRQjJDc2F4RE50RXZnUElEWEJZMnJpeE5KMFRlMnZpblkwa0VhN0tHSXI2WWYzVjlrRUxiVVdZVVl3VUtTOVdGZXJRVkVlWmdGem5YcEVxZlY0WlNVRkhNa2t2MFc0S0NSM2RJWl9zREpfX2M1UGdTa1BtUGFaMjg4YUFNN3ZQNzBTY09oSTg4?oc=5",
+     "s": "Yahoo Finance"
+    }
+   ],
+   "space": [
+    {
+     "t": "NASA Updates Spacewalk Dates to Replace Space Station Pump Module",
+     "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ1RwVTFhV3F3RkYtb1I2dnlkTF80aFBHUGw1cER5Mzl4ZkNfallZUUhfR2dpcUFmd2hnZ3RPblBLRzhtVUQ0QkFqYWR6WGVFTWVicWQwaDFpSUtBREZrUXFKbEMwOTJDRlBEUVdoUW9WYVlPT0RNdnNhaUVPSTBrenZSRm9kakgwWnltQjdQRnVlbDZJYzU0WnR1b0NOWEJpRDdTOGtqVkE5M2x3OU9QZlBSaDRWenRO?oc=5",
+     "s": "NASA (.gov)"
+    },
+    {
+     "t": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+     "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIdWQwbFdaSzgtZkZJYjd0THpfbF9BZFN6bXRPV2R2VnU5YktoVTZ5d29LeDh6MHl2anh0TjZTWXFBQ1BCZ1hLNGV5Nk91TXE0a1FYUDlSX0pucms?oc=5",
+     "s": "BBC"
+    },
+    {
+     "t": "Astronauts spacewalk to fix International Space Station cooling equipment",
+     "l": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWVZ3OFNqcEgzaDlVaGZGOG1JdE9ubXlJZ2tYTTdjNlFQc2wyYlVfem51UlBybm5MUHd3V3MtcnJ4TnBwMnA3R2tVVVNPT29tYWp3QjFsZXhnU3F0Si1wN3UyS2NkUENoQVNIeE4xbUFGMVB5bFNaVUVPc2xtUXA2S0EyM2I3RGF1SzFDTk85NHNxc3JJQUh2TGJKRzVCRlVqZHFodU10VFhoSENKQjRUUmFRdnM1QdIBuwFBVV95cUxPNFAzOXd0alVqQXRYMVAtc1BoU0ozUXBLaDItLWdzMW5qeTBSZmtRNTlDSjJ4QzFlaW9KUFZ5ek82d3k5V0lGMzg5SlJ0N2JGbkR1YmJRcDlFZElydTlNbnI1V05NeVNiVk5Hdl9oeS1oX3RQc05KRXFHWnkwcDk4WFMyQmJRSGtRTE0yb09ReTVxSXFFN1BEa1dtbWI4aGRQSEgxS0V4SklYcXR2YkRFLS1TbXdXUWN2WlJz?oc=5",
+     "s": "Al Jazeera"
+    }
+   ],
+   "cyber": [
+    {
+     "t": "AI Cyber Management, Connected Car Ban: The Week in Cybersecurity",
+     "l": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONC0tNmU0azJZVGlMMTNCUXVERi1Kb3h6dTlXcUxVYjdabDZ3Qk9fb1RidWN3YWNtckJXQldPbDBPZDRXdnExem9WX3lmUi1FTnJnYnRDbFo4UkR0Mkl1S0dIMW01QVh5elY3QjZ1SUk3Wm14MTBZS25KZnh2Sm9MaXIyT3NSNEFvUVJzbnA4RzJDNEo5Mmhub2FnMHByTUtHMzV4SFh3?oc=5",
+     "s": "Mexico Business News"
+    },
+    {
+     "t": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+     "l": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDVaeXdzM1ByVVZPRkhSdElmNHMyd2xYenZ0MEk3TnhFc3BfcmowTDNPU2dhdHNrUGFtdUpRQWloRmdmQWMyNUpoMnV1eHRzN0V5dl9lMW80NW1PZE1qSWhQbXN5SDJOV3l2N0prSUgxTi1TQ0JJZlBuajl3LTd3SThXV3ZYbjc40gGOAUFVX3lxTFAzQU9RbEZfX1NIVzUyN3VZMW1fQS1XcmtjQ0Z5ZnFFb2VuUjBaY1RyVkNMMTBoRjFjMkZoZ2pXSy13MHRHOWQ4dDlyR2paSDg3MEFkbkNvSTFJTkZ2S1RNVXFQazdVMjg0Z1YyOExTZWYwbGx1QlFod2U4N3h4WG0wRDlSUllJZl9DamxnN0E?oc=5",
+     "s": "CNBC"
+    },
+    {
+     "t": "APCIA introduces new centre to improve cybersecurity and operational resilience",
+     "l": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQazJ2WGJIc254TTZINHI0Wmk5VTF1Rkk5WDNERk1fNDNDYTRpNkwzM3FfWC01TUFhSC16YV9vd2Vvd2xaSGowcE1TWFJpdURZdkVISVk3a1EyaUVIOXkxS1AxaVRuYUFETHBlT2tHbE4tT21QX1ZWSVNrcFFPNXJvLUdZejlIVWZ6aGplb3E0ZGRqWFBMNFdHbGJ1ZG1qVW5VdXdjV1pJYklEcFBISlE?oc=5",
+     "s": "Reinsurance News"
+    }
+   ],
+   "wx": [
+    {
+     "t": "Hyderabad: 18°C now, high 28° / low 18°, rain chance 0%",
+     "l": "",
+     "s": "Open-Meteo"
+    }
+   ],
+   "travel": [
+    {
+     "t": "TRAVEL ALERT: Flying home for Christmas? A powerful storm could disrupt holiday travel nationwide, prompting airlines to offer waivers and rebooking options.",
+     "l": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOW1KRVBuUF9CcWw3WVhwRndKeU5JVFFCcDdyMDF0UGNtcUVJcjg1bWNYZTh3NXU2VURUX1FzY0Rxa2R0eG4weUFQRWtMY0hfSmNjYjVNZG5rREJxeG9nb1NxZTdmS3dJWFprTU1ZUVdTYTBCWlZhcFRHUTlPNi1zS3NSS2k2N0l6dVpNSjBxOS1YZThmbW9XSmJ4UzgxQTZIYjA2WDlFbDdCQjEtQzBoZjhUQkRTQ2dJTlNsRFA1VzgxeWFLY2h0UWtSNkNDMmdMSWZkcGdUOVdPQQ?oc=5",
+     "s": "Facebook"
+    },
+    {
+     "t": "Airlines issue travel waivers ahead of Christmas week storms",
+     "l": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOGpSZDdHZUFDcDEyU0FOaGMwTXV3QnFISFFCbzNEd1RUdkpEN2I1UUEtUmFRS01Cb2xJS21NOWxEcnQxeTdkM3phRktKLXZfcWY5MVdnV2MtZlJJYWprdHlpODluVjMzc1M1bzEwVjhaeHhHS3ZQM3RuQXJFZ1Rpa3VoalpnVXVGVkM1WHFleXZHUQ?oc=5",
+     "s": "The Points Guy"
+    },
+    {
+     "t": "United Airlines Issues Travel Warnings For 29 U.S. Airports Ahead Of Christmas Week Storms",
+     "l": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSjhmZWpTVklHQ0x4SUxfN0tCOXBOcjJsb3JKVkxVSE9sNldib0lCc2xTU3hnc3FVTVNiem91aEZVcm1ZNU51dldFMkxFck96Q1JsSF9WUC1hS2RYZDRwVzVyNXJNazFuXzhQZjRGMVJOZU1FX2ladTlWZ2VNQnR0SXdoYkdYdUx4NnNfYWR1eUJZcFJrOFdDakxCd1BJOEZrZnV6blhhaFVnaVl1UUdvY0Z3NW03Zw?oc=5",
+     "s": "TheTravel"
+    }
+   ],
+   "fed": [
+    {
+     "t": "Gold heads for third straight weekly loss on Fed rate hike concerns",
+     "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
+     "s": "CNBC"
+    },
+    {
+     "t": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+     "l": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
+     "s": "Reuters"
+    },
+    {
+     "t": "PCE Inflation Today: New Data Make Another Fed Rate Hike Look Likely",
+     "l": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWRoOE4zTzRjeHdORTJneTRIQnBwWm5TWUhEVFpiVEs2X2JqZ19waWJkTFBuR2hoNC13MkZCcDN4OUgzam5GWkc5Y1FHX3ZPTS1YcFpsRWs4VXMtT3RKZno4WGJlcXA3VlJzbEh6V3pPU0dLRmNHblQ5SjdWQVZ5Mk1aV1NYMmx0Q2c?oc=5",
+     "s": "Barron's"
+    }
+   ],
+   "oil": [
+    {
+     "t": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+     "l": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+     "s": "Reuters"
+    },
+    {
+     "t": "Current price of oil as of December 24, 2026",
+     "l": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRN0REaUhZMV9DaVBueDdLYnp6R1JjNnBrX09Cc01DM0pWLUdjRFNiaFdFaHpRYTg1NnY5TU5tSy16NzdYUjFCc3d4N2tPTWp4MFN3bS1DZ3RHSW1VUEQ0U3lB?oc=5",
+     "s": "Fortune"
+    },
+    {
+     "t": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next",
+     "l": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOGdRbXdVUU1nUFZtTk1BV1pFbnpJUEsxVVVBdE5UZkQxU2V4R3JTRmJHWHV3OTNBWDk5UVV0b3ptMC1HeWcxMUVVbWJHU2NYZDlUSERxeUZLV1RiTzdpOFJaejNuM0pDUEthVU9hRlZCbFE1aVlVUTBTWGVlNlItd1hlNFpXWWxMZThDU05aOExLOU9OTGNIclZrLTNQelBqTVljY3B4Y0stY0JJYVlOaTdLa01pV3NFaEV4dncxWkI?oc=5",
+     "s": "24/7 Wall St."
+    }
+   ]
+  }
+ },
+ "news_errors": []
 }
